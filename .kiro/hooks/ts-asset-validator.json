@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "TypeScript & Asset Validator",
+      "trigger": "PostFileSave",
+      "description": "Runs tsc --noEmit and scans for missing static asset references whenever a TypeScript source file is saved in src/",
+      "matcher": "src/.*\\.(ts|tsx)$",
+      "action": {
+        "type": "command",
+        "command": "cd /f/trapsoul_-2d-rage-troll-platformer && npx tsc --noEmit 2>&1 | head -40 && echo \"---ASSET-CHECK---\" && node -e \"\nconst fs = require('fs');\nconst path = require('path');\nconst src = fs.readFileSync(process.env.KIRO_FILE_PATH || '', 'utf8');\nconst assetRefs = [...src.matchAll(/['\\\"]([^'\\\"]*\\.(png|jpg|jpeg|gif|svg|mp3|wav|ogg|webp))['\\\"]/)].map(m => m[1]);\nlet broken = [];\nfor (const ref of assetRefs) {\n  const abs = ref.startsWith('/') ? path.join('public', ref) : path.join('src', ref);\n  if (!fs.existsSync(abs)) broken.push(ref);\n}\nif (broken.length) { console.error('MISSING ASSETS: ' + broken.join(', ')); process.exit(1); }\nelse { console.log('Asset paths OK'); }\n\" 2>&1",
+        "timeout": 30
+      }
+    }
+  ]
+}

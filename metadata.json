@@ -1,0 +1,6 @@
+{
+  "name": "TRAPSOUL: 2D Rage Troll Platformer",
+  "description": "A 16-bit retro troll platformer game packed with surprise traps, invisible obstacles, gravity inversions, dynamic troll narrator, 60 levels across 6 worlds, level editor, and speedrun replays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

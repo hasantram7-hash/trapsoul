@@ -1,0 +1,373 @@
+type,team,player,put_file_here,kind,nationality
+club,REAL MADRID,,assets/art/ui/flags/flag-real-madrid.png,BADGE/FLAG,
+club,REAL MADRID,I. CASILLAS,assets/art/players/real-madrid/i-casillas.png,PLAYER PHOTO (starting 6),Spain
+club,REAL MADRID,S. RAMOS,assets/art/players/real-madrid/s-ramos.png,PLAYER PHOTO (starting 6),Spain
+club,REAL MADRID,MARCELO,assets/art/players/real-madrid/marcelo.png,PLAYER PHOTO (starting 6),Brazil
+club,REAL MADRID,L. MODRIC,assets/art/players/real-madrid/l-modric.png,PLAYER PHOTO (starting 6),Croatia
+club,REAL MADRID,K. BENZEMA,assets/art/players/real-madrid/k-benzema.png,PLAYER PHOTO (starting 6),France
+club,REAL MADRID,C. RONALDO,assets/art/players/real-madrid/c-ronaldo.png,PLAYER PHOTO (starting 6),Portugal
+club,REAL MADRID,K. NAVAS,assets/art/players/real-madrid/k-navas.png,PLAYER PHOTO (bench),Costa Rica
+club,REAL MADRID,PEPE,assets/art/players/real-madrid/pepe.png,PLAYER PHOTO (bench),Portugal
+club,REAL MADRID,R. VARANE,assets/art/players/real-madrid/r-varane.png,PLAYER PHOTO (bench),France
+club,REAL MADRID,DANI CARVAJAL,assets/art/players/real-madrid/dani-carvajal.png,PLAYER PHOTO (bench),Spain
+club,REAL MADRID,A. ARBELOA,assets/art/players/real-madrid/a-arbeloa.png,PLAYER PHOTO (bench),Spain
+club,REAL MADRID,T. KROOS,assets/art/players/real-madrid/t-kroos.png,PLAYER PHOTO (bench),Germany
+club,REAL MADRID,CASEMIRO,assets/art/players/real-madrid/casemiro.png,PLAYER PHOTO (bench),Brazil
+club,REAL MADRID,XABI ALONSO,assets/art/players/real-madrid/xabi-alonso.png,PLAYER PHOTO (bench),Spain
+club,REAL MADRID,S. KHEDIRA,assets/art/players/real-madrid/s-khedira.png,PLAYER PHOTO (bench),Germany
+club,REAL MADRID,M. OZIL,assets/art/players/real-madrid/m-ozil.png,PLAYER PHOTO (bench),Germany
+club,REAL MADRID,A. DI MARIA,assets/art/players/real-madrid/a-di-maria.png,PLAYER PHOTO (bench),Argentina
+club,REAL MADRID,ISCO,assets/art/players/real-madrid/isco.png,PLAYER PHOTO (bench),Spain
+club,REAL MADRID,KAKA,assets/art/players/real-madrid/kaka.png,PLAYER PHOTO (bench),Brazil
+club,REAL MADRID,GUTI,assets/art/players/real-madrid/guti.png,PLAYER PHOTO (bench),Spain
+club,REAL MADRID,J. RODRIGUEZ,assets/art/players/real-madrid/j-rodriguez.png,PLAYER PHOTO (bench),Colombia
+club,REAL MADRID,G. BALE,assets/art/players/real-madrid/g-bale.png,PLAYER PHOTO (bench),Wales
+club,REAL MADRID,RAUL,assets/art/players/real-madrid/raul.png,PLAYER PHOTO (bench),Spain
+club,REAL MADRID,G. HIGUAIN,assets/art/players/real-madrid/g-higuain.png,PLAYER PHOTO (bench),Argentina
+club,REAL MADRID,R. VAN NISTELROOY,assets/art/players/real-madrid/r-van-nistelrooy.png,PLAYER PHOTO (bench),Netherlands
+club,REAL MADRID,A. MORATA,assets/art/players/real-madrid/a-morata.png,PLAYER PHOTO (bench),Spain
+club,REAL MADRID,M. ASENSIO,assets/art/players/real-madrid/m-asensio.png,PLAYER PHOTO (bench),Spain
+club,BARCELONA,,assets/art/ui/flags/flag-barcelona.png,BADGE/FLAG,
+club,BARCELONA,V. VALDES,assets/art/players/barcelona/v-valdes.png,PLAYER PHOTO (starting 6),Spain
+club,BARCELONA,G. PIQUE,assets/art/players/barcelona/g-pique.png,PLAYER PHOTO (starting 6),Spain
+club,BARCELONA,DANI ALVES,assets/art/players/barcelona/dani-alves.png,PLAYER PHOTO (starting 6),Brazil
+club,BARCELONA,XAVI,assets/art/players/barcelona/xavi.png,PLAYER PHOTO (starting 6),Spain
+club,BARCELONA,L. MESSI,assets/art/players/barcelona/l-messi.png,PLAYER PHOTO (starting 6),Argentina
+club,BARCELONA,L. SUAREZ,assets/art/players/barcelona/l-suarez.png,PLAYER PHOTO (starting 6),Uruguay
+club,BARCELONA,M. TER STEGEN,assets/art/players/barcelona/m-ter-stegen.png,PLAYER PHOTO (bench),Germany
+club,BARCELONA,C. PUYOL,assets/art/players/barcelona/c-puyol.png,PLAYER PHOTO (bench),Spain
+club,BARCELONA,J. ALBA,assets/art/players/barcelona/j-alba.png,PLAYER PHOTO (bench),Spain
+club,BARCELONA,J. MASCHERANO,assets/art/players/barcelona/j-mascherano.png,PLAYER PHOTO (bench),Argentina
+club,BARCELONA,A. INIESTA,assets/art/players/barcelona/a-iniesta.png,PLAYER PHOTO (bench),Spain
+club,BARCELONA,S. BUSQUETS,assets/art/players/barcelona/s-busquets.png,PLAYER PHOTO (bench),Spain
+club,BARCELONA,I. RAKITIC,assets/art/players/barcelona/i-rakitic.png,PLAYER PHOTO (bench),Croatia
+club,BARCELONA,C. FABREGAS,assets/art/players/barcelona/c-fabregas.png,PLAYER PHOTO (bench),Spain
+club,BARCELONA,NEYMAR,assets/art/players/barcelona/neymar.png,PLAYER PHOTO (bench),Brazil
+club,BARCELONA,D. VILLA,assets/art/players/barcelona/d-villa.png,PLAYER PHOTO (bench),Spain
+club,BARCELONA,S. ETOO,assets/art/players/barcelona/s-etoo.png,PLAYER PHOTO (bench),Cameroon
+club,BARCELONA,Z. IBRAHIMOVIC,assets/art/players/barcelona/z-ibrahimovic.png,PLAYER PHOTO (bench),Sweden
+club,BARCELONA,PEDRO,assets/art/players/barcelona/pedro.png,PLAYER PHOTO (bench),Spain
+club,ATLETICO MADRID,,assets/art/ui/flags/flag-atletico-madrid.png,BADGE/FLAG,
+club,ATLETICO MADRID,J. OBLAK,assets/art/players/atletico-madrid/j-oblak.png,PLAYER PHOTO (starting 6),Slovenia
+club,ATLETICO MADRID,D. GODIN,assets/art/players/atletico-madrid/d-godin.png,PLAYER PHOTO (starting 6),Uruguay
+club,ATLETICO MADRID,FILIPE LUIS,assets/art/players/atletico-madrid/filipe-luis.png,PLAYER PHOTO (starting 6),Brazil
+club,ATLETICO MADRID,KOKE,assets/art/players/atletico-madrid/koke.png,PLAYER PHOTO (starting 6),Spain
+club,ATLETICO MADRID,A. GRIEZMANN,assets/art/players/atletico-madrid/a-griezmann.png,PLAYER PHOTO (starting 6),France
+club,ATLETICO MADRID,DIEGO COSTA,assets/art/players/atletico-madrid/diego-costa.png,PLAYER PHOTO (starting 6),Spain
+club,ATLETICO MADRID,T. COURTOIS,assets/art/players/atletico-madrid/t-courtois.png,PLAYER PHOTO (bench),Belgium
+club,ATLETICO MADRID,JUANFRAN,assets/art/players/atletico-madrid/juanfran.png,PLAYER PHOTO (bench),Spain
+club,ATLETICO MADRID,GABI,assets/art/players/atletico-madrid/gabi.png,PLAYER PHOTO (bench),Spain
+club,ATLETICO MADRID,SAUL,assets/art/players/atletico-madrid/saul.png,PLAYER PHOTO (bench),Spain
+club,ATLETICO MADRID,Y. CARRASCO,assets/art/players/atletico-madrid/y-carrasco.png,PLAYER PHOTO (bench),Belgium
+club,ATLETICO MADRID,A. TURAN,assets/art/players/atletico-madrid/a-turan.png,PLAYER PHOTO (bench),Turkey
+club,ATLETICO MADRID,F. TORRES,assets/art/players/atletico-madrid/f-torres.png,PLAYER PHOTO (bench),Spain
+club,ATLETICO MADRID,R. FALCAO,assets/art/players/atletico-madrid/r-falcao.png,PLAYER PHOTO (bench),Colombia
+club,ATLETICO MADRID,D. FORLAN,assets/art/players/atletico-madrid/d-forlan.png,PLAYER PHOTO (bench),Uruguay
+club,ATLETICO MADRID,M. MANDZUKIC,assets/art/players/atletico-madrid/m-mandzukic.png,PLAYER PHOTO (bench),Croatia
+club,BAYERN MUNICH,,assets/art/ui/flags/flag-bayern-munich.png,BADGE/FLAG,
+club,BAYERN MUNICH,M. NEUER,assets/art/players/bayern-munich/m-neuer.png,PLAYER PHOTO (starting 6),Germany
+club,BAYERN MUNICH,P. LAHM,assets/art/players/bayern-munich/p-lahm.png,PLAYER PHOTO (starting 6),Germany
+club,BAYERN MUNICH,J. BOATENG,assets/art/players/bayern-munich/j-boateng.png,PLAYER PHOTO (starting 6),Germany
+club,BAYERN MUNICH,B. SCHWEINSTEIGER,assets/art/players/bayern-munich/b-schweinsteiger.png,PLAYER PHOTO (starting 6),Germany
+club,BAYERN MUNICH,A. ROBBEN,assets/art/players/bayern-munich/a-robben.png,PLAYER PHOTO (starting 6),Netherlands
+club,BAYERN MUNICH,R. LEWANDOWSKI,assets/art/players/bayern-munich/r-lewandowski.png,PLAYER PHOTO (starting 6),Poland
+club,BAYERN MUNICH,D. ALABA,assets/art/players/bayern-munich/d-alaba.png,PLAYER PHOTO (bench),Austria
+club,BAYERN MUNICH,M. HUMMELS,assets/art/players/bayern-munich/m-hummels.png,PLAYER PHOTO (bench),Germany
+club,BAYERN MUNICH,J. MARTINEZ,assets/art/players/bayern-munich/j-martinez.png,PLAYER PHOTO (bench),Spain
+club,BAYERN MUNICH,THIAGO,assets/art/players/bayern-munich/thiago.png,PLAYER PHOTO (bench),Spain
+club,BAYERN MUNICH,X. ALONSO,assets/art/players/bayern-munich/x-alonso.png,PLAYER PHOTO (bench),Spain
+club,BAYERN MUNICH,A. VIDAL,assets/art/players/bayern-munich/a-vidal.png,PLAYER PHOTO (bench),Chile
+club,BAYERN MUNICH,F. RIBERY,assets/art/players/bayern-munich/f-ribery.png,PLAYER PHOTO (bench),France
+club,BAYERN MUNICH,T. MULLER,assets/art/players/bayern-munich/t-muller.png,PLAYER PHOTO (bench),Germany
+club,BAYERN MUNICH,M. GOMEZ,assets/art/players/bayern-munich/m-gomez.png,PLAYER PHOTO (bench),Germany
+club,BAYERN MUNICH,K. COMAN,assets/art/players/bayern-munich/k-coman.png,PLAYER PHOTO (bench),France
+club,JUVENTUS,,assets/art/ui/flags/flag-juventus.png,BADGE/FLAG,
+club,JUVENTUS,G. BUFFON,assets/art/players/juventus/g-buffon.png,PLAYER PHOTO (starting 6),Italy
+club,JUVENTUS,G. CHIELLINI,assets/art/players/juventus/g-chiellini.png,PLAYER PHOTO (starting 6),Italy
+club,JUVENTUS,L. BONUCCI,assets/art/players/juventus/l-bonucci.png,PLAYER PHOTO (starting 6),Italy
+club,JUVENTUS,P. POGBA,assets/art/players/juventus/p-pogba.png,PLAYER PHOTO (starting 6),France
+club,JUVENTUS,P. DYBALA,assets/art/players/juventus/p-dybala.png,PLAYER PHOTO (starting 6),Argentina
+club,JUVENTUS,G. HIGUAIN,assets/art/players/juventus/g-higuain.png,PLAYER PHOTO (starting 6),Argentina
+club,JUVENTUS,A. BARZAGLI,assets/art/players/juventus/a-barzagli.png,PLAYER PHOTO (bench),Italy
+club,JUVENTUS,DANI ALVES,assets/art/players/juventus/dani-alves.png,PLAYER PHOTO (bench),Brazil
+club,JUVENTUS,A. PIRLO,assets/art/players/juventus/a-pirlo.png,PLAYER PHOTO (bench),Italy
+club,JUVENTUS,A. VIDAL,assets/art/players/juventus/a-vidal.png,PLAYER PHOTO (bench),Chile
+club,JUVENTUS,C. MARCHISIO,assets/art/players/juventus/c-marchisio.png,PLAYER PHOTO (bench),Italy
+club,JUVENTUS,M. PJANIC,assets/art/players/juventus/m-pjanic.png,PLAYER PHOTO (bench),Bosnia
+club,JUVENTUS,S. KHEDIRA,assets/art/players/juventus/s-khedira.png,PLAYER PHOTO (bench),Germany
+club,JUVENTUS,C. TEVEZ,assets/art/players/juventus/c-tevez.png,PLAYER PHOTO (bench),Argentina
+club,JUVENTUS,A. DEL PIERO,assets/art/players/juventus/a-del-piero.png,PLAYER PHOTO (bench),Italy
+club,JUVENTUS,M. MANDZUKIC,assets/art/players/juventus/m-mandzukic.png,PLAYER PHOTO (bench),Croatia
+club,DORTMUND,,assets/art/ui/flags/flag-dortmund.png,BADGE/FLAG,
+club,DORTMUND,R. WEIDENFELLER,assets/art/players/dortmund/r-weidenfeller.png,PLAYER PHOTO (starting 6),Germany
+club,DORTMUND,M. HUMMELS,assets/art/players/dortmund/m-hummels.png,PLAYER PHOTO (starting 6),Germany
+club,DORTMUND,L. PISZCZEK,assets/art/players/dortmund/l-piszczek.png,PLAYER PHOTO (starting 6),Poland
+club,DORTMUND,M. GOTZE,assets/art/players/dortmund/m-gotze.png,PLAYER PHOTO (starting 6),Germany
+club,DORTMUND,M. REUS,assets/art/players/dortmund/m-reus.png,PLAYER PHOTO (starting 6),Germany
+club,DORTMUND,P. AUBAMEYANG,assets/art/players/dortmund/p-aubameyang.png,PLAYER PHOTO (starting 6),Gabon
+club,DORTMUND,M. SCHMELZER,assets/art/players/dortmund/m-schmelzer.png,PLAYER PHOTO (bench),Germany
+club,DORTMUND,S. KEHL,assets/art/players/dortmund/s-kehl.png,PLAYER PHOTO (bench),Germany
+club,DORTMUND,I. GUNDOGAN,assets/art/players/dortmund/i-gundogan.png,PLAYER PHOTO (bench),Germany
+club,DORTMUND,K. GROSSKREUTZ,assets/art/players/dortmund/k-grosskreutz.png,PLAYER PHOTO (bench),Germany
+club,DORTMUND,S. KAGAWA,assets/art/players/dortmund/s-kagawa.png,PLAYER PHOTO (bench),Japan
+club,DORTMUND,N. SAHIN,assets/art/players/dortmund/n-sahin.png,PLAYER PHOTO (bench),Turkey
+club,DORTMUND,R. LEWANDOWSKI,assets/art/players/dortmund/r-lewandowski.png,PLAYER PHOTO (bench),Poland
+club,DORTMUND,N. SUBOTIC,assets/art/players/dortmund/n-subotic.png,PLAYER PHOTO (bench),Serbia
+club,DORTMUND,O. DEMBELE,assets/art/players/dortmund/o-dembele.png,PLAYER PHOTO (bench),France
+club,DORTMUND,C. PULISIC,assets/art/players/dortmund/c-pulisic.png,PLAYER PHOTO (bench),USA
+club,PSG,,assets/art/ui/flags/flag-psg.png,BADGE/FLAG,
+club,PSG,S. SIRIGU,assets/art/players/psg/s-sirigu.png,PLAYER PHOTO (starting 6),Italy
+club,PSG,THIAGO SILVA,assets/art/players/psg/thiago-silva.png,PLAYER PHOTO (starting 6),Brazil
+club,PSG,MARQUINHOS,assets/art/players/psg/marquinhos.png,PLAYER PHOTO (starting 6),Brazil
+club,PSG,M. VERRATTI,assets/art/players/psg/m-verratti.png,PLAYER PHOTO (starting 6),Italy
+club,PSG,E. CAVANI,assets/art/players/psg/e-cavani.png,PLAYER PHOTO (starting 6),Uruguay
+club,PSG,Z. IBRAHIMOVIC,assets/art/players/psg/z-ibrahimovic.png,PLAYER PHOTO (starting 6),Sweden
+club,PSG,DANI ALVES,assets/art/players/psg/dani-alves.png,PLAYER PHOTO (bench),Brazil
+club,PSG,B. MATUIDI,assets/art/players/psg/b-matuidi.png,PLAYER PHOTO (bench),France
+club,PSG,A. RABIOT,assets/art/players/psg/a-rabiot.png,PLAYER PHOTO (bench),France
+club,PSG,A. DI MARIA,assets/art/players/psg/a-di-maria.png,PLAYER PHOTO (bench),Argentina
+club,PSG,J. PASTORE,assets/art/players/psg/j-pastore.png,PLAYER PHOTO (bench),Argentina
+club,PSG,NEYMAR,assets/art/players/psg/neymar.png,PLAYER PHOTO (bench),Brazil
+club,PSG,K. MBAPPE,assets/art/players/psg/k-mbappe.png,PLAYER PHOTO (bench),France
+club,MANCHESTER UNITED,,assets/art/ui/flags/flag-manchester-united.png,BADGE/FLAG,
+club,MANCHESTER UNITED,E. VAN DER SAR,assets/art/players/manchester-united/e-van-der-sar.png,PLAYER PHOTO (starting 6),Netherlands
+club,MANCHESTER UNITED,R. FERDINAND,assets/art/players/manchester-united/r-ferdinand.png,PLAYER PHOTO (starting 6),England
+club,MANCHESTER UNITED,N. VIDIC,assets/art/players/manchester-united/n-vidic.png,PLAYER PHOTO (starting 6),Serbia
+club,MANCHESTER UNITED,M. CARRICK,assets/art/players/manchester-united/m-carrick.png,PLAYER PHOTO (starting 6),England
+club,MANCHESTER UNITED,W. ROONEY,assets/art/players/manchester-united/w-rooney.png,PLAYER PHOTO (starting 6),England
+club,MANCHESTER UNITED,R. VAN PERSIE,assets/art/players/manchester-united/r-van-persie.png,PLAYER PHOTO (starting 6),Netherlands
+club,MANCHESTER UNITED,D. DE GEA,assets/art/players/manchester-united/d-de-gea.png,PLAYER PHOTO (bench),Spain
+club,MANCHESTER UNITED,P. EVRA,assets/art/players/manchester-united/p-evra.png,PLAYER PHOTO (bench),France
+club,MANCHESTER UNITED,P. SCHOLES,assets/art/players/manchester-united/p-scholes.png,PLAYER PHOTO (bench),England
+club,MANCHESTER UNITED,R. GIGGS,assets/art/players/manchester-united/r-giggs.png,PLAYER PHOTO (bench),Wales
+club,MANCHESTER UNITED,A. VALENCIA,assets/art/players/manchester-united/a-valencia.png,PLAYER PHOTO (bench),Ecuador
+club,MANCHESTER UNITED,N. MATIC,assets/art/players/manchester-united/n-matic.png,PLAYER PHOTO (bench),Serbia
+club,MANCHESTER UNITED,P. POGBA,assets/art/players/manchester-united/p-pogba.png,PLAYER PHOTO (bench),France
+club,MANCHESTER UNITED,J. HERNANDEZ,assets/art/players/manchester-united/j-hernandez.png,PLAYER PHOTO (bench),Mexico
+club,MANCHESTER UNITED,D. BERBATOV,assets/art/players/manchester-united/d-berbatov.png,PLAYER PHOTO (bench),Bulgaria
+club,MANCHESTER UNITED,R. LUKAKU,assets/art/players/manchester-united/r-lukaku.png,PLAYER PHOTO (bench),Belgium
+club,MANCHESTER UNITED,Z. IBRAHIMOVIC,assets/art/players/manchester-united/z-ibrahimovic.png,PLAYER PHOTO (bench),Sweden
+club,MANCHESTER CITY,,assets/art/ui/flags/flag-manchester-city.png,BADGE/FLAG,
+club,MANCHESTER CITY,J. HART,assets/art/players/manchester-city/j-hart.png,PLAYER PHOTO (starting 6),England
+club,MANCHESTER CITY,V. KOMPANY,assets/art/players/manchester-city/v-kompany.png,PLAYER PHOTO (starting 6),Belgium
+club,MANCHESTER CITY,P. ZABALETA,assets/art/players/manchester-city/p-zabaleta.png,PLAYER PHOTO (starting 6),Argentina
+club,MANCHESTER CITY,D. SILVA,assets/art/players/manchester-city/d-silva.png,PLAYER PHOTO (starting 6),Spain
+club,MANCHESTER CITY,S. AGUERO,assets/art/players/manchester-city/s-aguero.png,PLAYER PHOTO (starting 6),Argentina
+club,MANCHESTER CITY,E. DZEKO,assets/art/players/manchester-city/e-dzeko.png,PLAYER PHOTO (starting 6),Bosnia
+club,MANCHESTER CITY,K. WALKER,assets/art/players/manchester-city/k-walker.png,PLAYER PHOTO (bench),England
+club,MANCHESTER CITY,A. KOLAROV,assets/art/players/manchester-city/a-kolarov.png,PLAYER PHOTO (bench),Serbia
+club,MANCHESTER CITY,Y. TOURE,assets/art/players/manchester-city/y-toure.png,PLAYER PHOTO (bench),Ivory Coast
+club,MANCHESTER CITY,FERNANDINHO,assets/art/players/manchester-city/fernandinho.png,PLAYER PHOTO (bench),Brazil
+club,MANCHESTER CITY,K. DE BRUYNE,assets/art/players/manchester-city/k-de-bruyne.png,PLAYER PHOTO (bench),Belgium
+club,MANCHESTER CITY,M. NASRI,assets/art/players/manchester-city/m-nasri.png,PLAYER PHOTO (bench),France
+club,MANCHESTER CITY,R. STERLING,assets/art/players/manchester-city/r-sterling.png,PLAYER PHOTO (bench),England
+club,MANCHESTER CITY,L. SANE,assets/art/players/manchester-city/l-sane.png,PLAYER PHOTO (bench),Germany
+club,MANCHESTER CITY,C. TEVEZ,assets/art/players/manchester-city/c-tevez.png,PLAYER PHOTO (bench),Argentina
+club,MANCHESTER CITY,GABRIEL JESUS,assets/art/players/manchester-city/gabriel-jesus.png,PLAYER PHOTO (bench),Brazil
+club,CHELSEA,,assets/art/ui/flags/flag-chelsea.png,BADGE/FLAG,
+club,CHELSEA,P. CECH,assets/art/players/chelsea/p-cech.png,PLAYER PHOTO (starting 6),Czech Republic
+club,CHELSEA,J. TERRY,assets/art/players/chelsea/j-terry.png,PLAYER PHOTO (starting 6),England
+club,CHELSEA,B. IVANOVIC,assets/art/players/chelsea/b-ivanovic.png,PLAYER PHOTO (starting 6),Serbia
+club,CHELSEA,F. LAMPARD,assets/art/players/chelsea/f-lampard.png,PLAYER PHOTO (starting 6),England
+club,CHELSEA,E. HAZARD,assets/art/players/chelsea/e-hazard.png,PLAYER PHOTO (starting 6),Belgium
+club,CHELSEA,D. DROGBA,assets/art/players/chelsea/d-drogba.png,PLAYER PHOTO (starting 6),Ivory Coast
+club,CHELSEA,T. COURTOIS,assets/art/players/chelsea/t-courtois.png,PLAYER PHOTO (bench),Belgium
+club,CHELSEA,D. LUIZ,assets/art/players/chelsea/d-luiz.png,PLAYER PHOTO (bench),Brazil
+club,CHELSEA,A. COLE,assets/art/players/chelsea/a-cole.png,PLAYER PHOTO (bench),England
+club,CHELSEA,G. CAHILL,assets/art/players/chelsea/g-cahill.png,PLAYER PHOTO (bench),England
+club,CHELSEA,C. AZPILICUETA,assets/art/players/chelsea/c-azpilicueta.png,PLAYER PHOTO (bench),Spain
+club,CHELSEA,N. KANTE,assets/art/players/chelsea/n-kante.png,PLAYER PHOTO (bench),France
+club,CHELSEA,C. FABREGAS,assets/art/players/chelsea/c-fabregas.png,PLAYER PHOTO (bench),Spain
+club,CHELSEA,J. MATA,assets/art/players/chelsea/j-mata.png,PLAYER PHOTO (bench),Spain
+club,CHELSEA,OSCAR,assets/art/players/chelsea/oscar.png,PLAYER PHOTO (bench),Brazil
+club,CHELSEA,WILLIAN,assets/art/players/chelsea/willian.png,PLAYER PHOTO (bench),Brazil
+club,CHELSEA,DIEGO COSTA,assets/art/players/chelsea/diego-costa.png,PLAYER PHOTO (bench),Spain
+club,CHELSEA,F. TORRES,assets/art/players/chelsea/f-torres.png,PLAYER PHOTO (bench),Spain
+club,INTER MILAN,,assets/art/ui/flags/flag-inter-milan.png,BADGE/FLAG,
+club,INTER MILAN,J. CESAR,assets/art/players/inter-milan/j-cesar.png,PLAYER PHOTO (starting 6),Brazil
+club,INTER MILAN,LUCIO,assets/art/players/inter-milan/lucio.png,PLAYER PHOTO (starting 6),Brazil
+club,INTER MILAN,J. ZANETTI,assets/art/players/inter-milan/j-zanetti.png,PLAYER PHOTO (starting 6),Argentina
+club,INTER MILAN,W. SNEIJDER,assets/art/players/inter-milan/w-sneijder.png,PLAYER PHOTO (starting 6),Netherlands
+club,INTER MILAN,D. MILITO,assets/art/players/inter-milan/d-milito.png,PLAYER PHOTO (starting 6),Argentina
+club,INTER MILAN,S. ETOO,assets/art/players/inter-milan/s-etoo.png,PLAYER PHOTO (starting 6),Cameroon
+club,INTER MILAN,M. MATERAZZI,assets/art/players/inter-milan/m-materazzi.png,PLAYER PHOTO (bench),Italy
+club,INTER MILAN,MAICON,assets/art/players/inter-milan/maicon.png,PLAYER PHOTO (bench),Brazil
+club,INTER MILAN,E. CAMBIASSO,assets/art/players/inter-milan/e-cambiasso.png,PLAYER PHOTO (bench),Argentina
+club,INTER MILAN,T. MOTTA,assets/art/players/inter-milan/t-motta.png,PLAYER PHOTO (bench),Italy
+club,INTER MILAN,M. ICARDI,assets/art/players/inter-milan/m-icardi.png,PLAYER PHOTO (bench),Argentina
+club,INTER MILAN,Z. IBRAHIMOVIC,assets/art/players/inter-milan/z-ibrahimovic.png,PLAYER PHOTO (bench),Sweden
+nation,PORTUGAL,,assets/art/ui/flags/flag-portugal.png,BADGE/FLAG,
+nation,PORTUGAL,RUI PATRICIO,assets/art/players/portugal/rui-patricio.png,PLAYER PHOTO (starting 6),Portugal
+nation,PORTUGAL,PEPE,assets/art/players/portugal/pepe.png,PLAYER PHOTO (starting 6),Portugal
+nation,PORTUGAL,R. CARVALHO,assets/art/players/portugal/r-carvalho.png,PLAYER PHOTO (starting 6),Portugal
+nation,PORTUGAL,J. MOUTINHO,assets/art/players/portugal/j-moutinho.png,PLAYER PHOTO (starting 6),Portugal
+nation,PORTUGAL,NANI,assets/art/players/portugal/nani.png,PLAYER PHOTO (starting 6),Portugal
+nation,PORTUGAL,C. RONALDO,assets/art/players/portugal/c-ronaldo.png,PLAYER PHOTO (starting 6),Portugal
+nation,PORTUGAL,J. FONTE,assets/art/players/portugal/j-fonte.png,PLAYER PHOTO (bench),Portugal
+nation,PORTUGAL,F. COENTRAO,assets/art/players/portugal/f-coentrao.png,PLAYER PHOTO (bench),Portugal
+nation,PORTUGAL,J. CANCELO,assets/art/players/portugal/j-cancelo.png,PLAYER PHOTO (bench),Portugal
+nation,PORTUGAL,W. CARVALHO,assets/art/players/portugal/w-carvalho.png,PLAYER PHOTO (bench),Portugal
+nation,PORTUGAL,RENATO SANCHES,assets/art/players/portugal/renato-sanches.png,PLAYER PHOTO (bench),Portugal
+nation,PORTUGAL,BERNARDO SILVA,assets/art/players/portugal/bernardo-silva.png,PLAYER PHOTO (bench),Portugal
+nation,PORTUGAL,JOAO MARIO,assets/art/players/portugal/joao-mario.png,PLAYER PHOTO (bench),Portugal
+nation,PORTUGAL,R. QUARESMA,assets/art/players/portugal/r-quaresma.png,PLAYER PHOTO (bench),Portugal
+nation,PORTUGAL,A. SILVA,assets/art/players/portugal/a-silva.png,PLAYER PHOTO (bench),Portugal
+nation,BRAZIL,,assets/art/ui/flags/flag-brazil.png,BADGE/FLAG,
+nation,BRAZIL,ALISSON,assets/art/players/brazil/alisson.png,PLAYER PHOTO (starting 6),Brazil
+nation,BRAZIL,T. SILVA,assets/art/players/brazil/t-silva.png,PLAYER PHOTO (starting 6),Brazil
+nation,BRAZIL,MARCELO,assets/art/players/brazil/marcelo.png,PLAYER PHOTO (starting 6),Brazil
+nation,BRAZIL,P. COUTINHO,assets/art/players/brazil/p-coutinho.png,PLAYER PHOTO (starting 6),Brazil
+nation,BRAZIL,NEYMAR,assets/art/players/brazil/neymar.png,PLAYER PHOTO (starting 6),Brazil
+nation,BRAZIL,GABRIEL JESUS,assets/art/players/brazil/gabriel-jesus.png,PLAYER PHOTO (starting 6),Brazil
+nation,BRAZIL,DANI ALVES,assets/art/players/brazil/dani-alves.png,PLAYER PHOTO (bench),Brazil
+nation,BRAZIL,MARQUINHOS,assets/art/players/brazil/marquinhos.png,PLAYER PHOTO (bench),Brazil
+nation,BRAZIL,D. LUIZ,assets/art/players/brazil/d-luiz.png,PLAYER PHOTO (bench),Brazil
+nation,BRAZIL,CASEMIRO,assets/art/players/brazil/casemiro.png,PLAYER PHOTO (bench),Brazil
+nation,BRAZIL,FERNANDINHO,assets/art/players/brazil/fernandinho.png,PLAYER PHOTO (bench),Brazil
+nation,BRAZIL,PAULINHO,assets/art/players/brazil/paulinho.png,PLAYER PHOTO (bench),Brazil
+nation,BRAZIL,KAKA,assets/art/players/brazil/kaka.png,PLAYER PHOTO (bench),Brazil
+nation,BRAZIL,WILLIAN,assets/art/players/brazil/willian.png,PLAYER PHOTO (bench),Brazil
+nation,BRAZIL,R. FIRMINO,assets/art/players/brazil/r-firmino.png,PLAYER PHOTO (bench),Brazil
+nation,BRAZIL,FRED,assets/art/players/brazil/fred.png,PLAYER PHOTO (bench),Brazil
+nation,ARGENTINA,,assets/art/ui/flags/flag-argentina.png,BADGE/FLAG,
+nation,ARGENTINA,S. ROMERO,assets/art/players/argentina/s-romero.png,PLAYER PHOTO (starting 6),Argentina
+nation,ARGENTINA,J. MASCHERANO,assets/art/players/argentina/j-mascherano.png,PLAYER PHOTO (starting 6),Argentina
+nation,ARGENTINA,N. OTAMENDI,assets/art/players/argentina/n-otamendi.png,PLAYER PHOTO (starting 6),Argentina
+nation,ARGENTINA,A. DI MARIA,assets/art/players/argentina/a-di-maria.png,PLAYER PHOTO (starting 6),Argentina
+nation,ARGENTINA,L. MESSI,assets/art/players/argentina/l-messi.png,PLAYER PHOTO (starting 6),Argentina
+nation,ARGENTINA,S. AGUERO,assets/art/players/argentina/s-aguero.png,PLAYER PHOTO (starting 6),Argentina
+nation,ARGENTINA,J. ZANETTI,assets/art/players/argentina/j-zanetti.png,PLAYER PHOTO (bench),Argentina
+nation,ARGENTINA,M. ROJO,assets/art/players/argentina/m-rojo.png,PLAYER PHOTO (bench),Argentina
+nation,ARGENTINA,E. BANEGA,assets/art/players/argentina/e-banega.png,PLAYER PHOTO (bench),Argentina
+nation,ARGENTINA,G. HIGUAIN,assets/art/players/argentina/g-higuain.png,PLAYER PHOTO (bench),Argentina
+nation,ARGENTINA,P. DYBALA,assets/art/players/argentina/p-dybala.png,PLAYER PHOTO (bench),Argentina
+nation,ARGENTINA,E. LAVEZZI,assets/art/players/argentina/e-lavezzi.png,PLAYER PHOTO (bench),Argentina
+nation,ARGENTINA,C. TEVEZ,assets/art/players/argentina/c-tevez.png,PLAYER PHOTO (bench),Argentina
+nation,FRANCE,,assets/art/ui/flags/flag-france.png,BADGE/FLAG,
+nation,FRANCE,H. LLORIS,assets/art/players/france/h-lloris.png,PLAYER PHOTO (starting 6),France
+nation,FRANCE,R. VARANE,assets/art/players/france/r-varane.png,PLAYER PHOTO (starting 6),France
+nation,FRANCE,S. UMTITI,assets/art/players/france/s-umtiti.png,PLAYER PHOTO (starting 6),France
+nation,FRANCE,P. POGBA,assets/art/players/france/p-pogba.png,PLAYER PHOTO (starting 6),France
+nation,FRANCE,A. GRIEZMANN,assets/art/players/france/a-griezmann.png,PLAYER PHOTO (starting 6),France
+nation,FRANCE,K. MBAPPE,assets/art/players/france/k-mbappe.png,PLAYER PHOTO (starting 6),France
+nation,FRANCE,P. EVRA,assets/art/players/france/p-evra.png,PLAYER PHOTO (bench),France
+nation,FRANCE,B. PAVARD,assets/art/players/france/b-pavard.png,PLAYER PHOTO (bench),France
+nation,FRANCE,L. HERNANDEZ,assets/art/players/france/l-hernandez.png,PLAYER PHOTO (bench),France
+nation,FRANCE,N. KANTE,assets/art/players/france/n-kante.png,PLAYER PHOTO (bench),France
+nation,FRANCE,B. MATUIDI,assets/art/players/france/b-matuidi.png,PLAYER PHOTO (bench),France
+nation,FRANCE,M. NASRI,assets/art/players/france/m-nasri.png,PLAYER PHOTO (bench),France
+nation,FRANCE,K. BENZEMA,assets/art/players/france/k-benzema.png,PLAYER PHOTO (bench),France
+nation,FRANCE,F. RIBERY,assets/art/players/france/f-ribery.png,PLAYER PHOTO (bench),France
+nation,FRANCE,O. GIROUD,assets/art/players/france/o-giroud.png,PLAYER PHOTO (bench),France
+nation,FRANCE,O. DEMBELE,assets/art/players/france/o-dembele.png,PLAYER PHOTO (bench),France
+nation,SPAIN,,assets/art/ui/flags/flag-spain.png,BADGE/FLAG,
+nation,SPAIN,I. CASILLAS,assets/art/players/spain/i-casillas.png,PLAYER PHOTO (starting 6),Spain
+nation,SPAIN,S. RAMOS,assets/art/players/spain/s-ramos.png,PLAYER PHOTO (starting 6),Spain
+nation,SPAIN,G. PIQUE,assets/art/players/spain/g-pique.png,PLAYER PHOTO (starting 6),Spain
+nation,SPAIN,A. INIESTA,assets/art/players/spain/a-iniesta.png,PLAYER PHOTO (starting 6),Spain
+nation,SPAIN,D. VILLA,assets/art/players/spain/d-villa.png,PLAYER PHOTO (starting 6),Spain
+nation,SPAIN,F. TORRES,assets/art/players/spain/f-torres.png,PLAYER PHOTO (starting 6),Spain
+nation,SPAIN,D. DE GEA,assets/art/players/spain/d-de-gea.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,C. PUYOL,assets/art/players/spain/c-puyol.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,J. ALBA,assets/art/players/spain/j-alba.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,DANI CARVAJAL,assets/art/players/spain/dani-carvajal.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,XAVI,assets/art/players/spain/xavi.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,S. BUSQUETS,assets/art/players/spain/s-busquets.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,XABI ALONSO,assets/art/players/spain/xabi-alonso.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,D. SILVA,assets/art/players/spain/d-silva.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,C. FABREGAS,assets/art/players/spain/c-fabregas.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,KOKE,assets/art/players/spain/koke.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,ISCO,assets/art/players/spain/isco.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,J. MATA,assets/art/players/spain/j-mata.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,PEDRO,assets/art/players/spain/pedro.png,PLAYER PHOTO (bench),Spain
+nation,SPAIN,A. MORATA,assets/art/players/spain/a-morata.png,PLAYER PHOTO (bench),Spain
+nation,GERMANY,,assets/art/ui/flags/flag-germany.png,BADGE/FLAG,
+nation,GERMANY,M. NEUER,assets/art/players/germany/m-neuer.png,PLAYER PHOTO (starting 6),Germany
+nation,GERMANY,P. LAHM,assets/art/players/germany/p-lahm.png,PLAYER PHOTO (starting 6),Germany
+nation,GERMANY,J. BOATENG,assets/art/players/germany/j-boateng.png,PLAYER PHOTO (starting 6),Germany
+nation,GERMANY,T. KROOS,assets/art/players/germany/t-kroos.png,PLAYER PHOTO (starting 6),Germany
+nation,GERMANY,T. MULLER,assets/art/players/germany/t-muller.png,PLAYER PHOTO (starting 6),Germany
+nation,GERMANY,M. KLOSE,assets/art/players/germany/m-klose.png,PLAYER PHOTO (starting 6),Germany
+nation,GERMANY,M. HUMMELS,assets/art/players/germany/m-hummels.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,P. MERTESACKER,assets/art/players/germany/p-mertesacker.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,J. KIMMICH,assets/art/players/germany/j-kimmich.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,B. SCHWEINSTEIGER,assets/art/players/germany/b-schweinsteiger.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,M. OZIL,assets/art/players/germany/m-ozil.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,S. KHEDIRA,assets/art/players/germany/s-khedira.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,I. GUNDOGAN,assets/art/players/germany/i-gundogan.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,M. GOTZE,assets/art/players/germany/m-gotze.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,M. REUS,assets/art/players/germany/m-reus.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,M. GOMEZ,assets/art/players/germany/m-gomez.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,L. SANE,assets/art/players/germany/l-sane.png,PLAYER PHOTO (bench),Germany
+nation,GERMANY,T. WERNER,assets/art/players/germany/t-werner.png,PLAYER PHOTO (bench),Germany
+nation,ITALY,,assets/art/ui/flags/flag-italy.png,BADGE/FLAG,
+nation,ITALY,G. BUFFON,assets/art/players/italy/g-buffon.png,PLAYER PHOTO (starting 6),Italy
+nation,ITALY,G. CHIELLINI,assets/art/players/italy/g-chiellini.png,PLAYER PHOTO (starting 6),Italy
+nation,ITALY,L. BONUCCI,assets/art/players/italy/l-bonucci.png,PLAYER PHOTO (starting 6),Italy
+nation,ITALY,A. PIRLO,assets/art/players/italy/a-pirlo.png,PLAYER PHOTO (starting 6),Italy
+nation,ITALY,M. BALOTELLI,assets/art/players/italy/m-balotelli.png,PLAYER PHOTO (starting 6),Italy
+nation,ITALY,C. IMMOBILE,assets/art/players/italy/c-immobile.png,PLAYER PHOTO (starting 6),Italy
+nation,ITALY,G. DONNARUMMA,assets/art/players/italy/g-donnarumma.png,PLAYER PHOTO (bench),Italy
+nation,ITALY,A. BARZAGLI,assets/art/players/italy/a-barzagli.png,PLAYER PHOTO (bench),Italy
+nation,ITALY,D. DE ROSSI,assets/art/players/italy/d-de-rossi.png,PLAYER PHOTO (bench),Italy
+nation,ITALY,C. MARCHISIO,assets/art/players/italy/c-marchisio.png,PLAYER PHOTO (bench),Italy
+nation,ITALY,M. VERRATTI,assets/art/players/italy/m-verratti.png,PLAYER PHOTO (bench),Italy
+nation,ITALY,JORGINHO,assets/art/players/italy/jorginho.png,PLAYER PHOTO (bench),Italy
+nation,ITALY,L. INSIGNE,assets/art/players/italy/l-insigne.png,PLAYER PHOTO (bench),Italy
+nation,ITALY,S. EL SHAARAWY,assets/art/players/italy/s-el-shaarawy.png,PLAYER PHOTO (bench),Italy
+nation,ENGLAND,,assets/art/ui/flags/flag-england.png,BADGE/FLAG,
+nation,ENGLAND,J. HART,assets/art/players/england/j-hart.png,PLAYER PHOTO (starting 6),England
+nation,ENGLAND,J. TERRY,assets/art/players/england/j-terry.png,PLAYER PHOTO (starting 6),England
+nation,ENGLAND,R. FERDINAND,assets/art/players/england/r-ferdinand.png,PLAYER PHOTO (starting 6),England
+nation,ENGLAND,S. GERRARD,assets/art/players/england/s-gerrard.png,PLAYER PHOTO (starting 6),England
+nation,ENGLAND,W. ROONEY,assets/art/players/england/w-rooney.png,PLAYER PHOTO (starting 6),England
+nation,ENGLAND,H. KANE,assets/art/players/england/h-kane.png,PLAYER PHOTO (starting 6),England
+nation,ENGLAND,K. WALKER,assets/art/players/england/k-walker.png,PLAYER PHOTO (bench),England
+nation,ENGLAND,G. CAHILL,assets/art/players/england/g-cahill.png,PLAYER PHOTO (bench),England
+nation,ENGLAND,J. STONES,assets/art/players/england/j-stones.png,PLAYER PHOTO (bench),England
+nation,ENGLAND,F. LAMPARD,assets/art/players/england/f-lampard.png,PLAYER PHOTO (bench),England
+nation,ENGLAND,J. HENDERSON,assets/art/players/england/j-henderson.png,PLAYER PHOTO (bench),England
+nation,ENGLAND,D. ALLI,assets/art/players/england/d-alli.png,PLAYER PHOTO (bench),England
+nation,ENGLAND,R. STERLING,assets/art/players/england/r-sterling.png,PLAYER PHOTO (bench),England
+nation,ENGLAND,J. VARDY,assets/art/players/england/j-vardy.png,PLAYER PHOTO (bench),England
+nation,ENGLAND,D. WELBECK,assets/art/players/england/d-welbeck.png,PLAYER PHOTO (bench),England
+nation,NETHERLANDS,,assets/art/ui/flags/flag-netherlands.png,BADGE/FLAG,
+nation,NETHERLANDS,M. STEKELENBURG,assets/art/players/netherlands/m-stekelenburg.png,PLAYER PHOTO (starting 6),Netherlands
+nation,NETHERLANDS,J. HEITINGA,assets/art/players/netherlands/j-heitinga.png,PLAYER PHOTO (starting 6),Netherlands
+nation,NETHERLANDS,G. VAN BRONCKHORST,assets/art/players/netherlands/g-van-bronckhorst.png,PLAYER PHOTO (starting 6),Netherlands
+nation,NETHERLANDS,W. SNEIJDER,assets/art/players/netherlands/w-sneijder.png,PLAYER PHOTO (starting 6),Netherlands
+nation,NETHERLANDS,A. ROBBEN,assets/art/players/netherlands/a-robben.png,PLAYER PHOTO (starting 6),Netherlands
+nation,NETHERLANDS,R. VAN PERSIE,assets/art/players/netherlands/r-van-persie.png,PLAYER PHOTO (starting 6),Netherlands
+nation,NETHERLANDS,V. VAN DIJK,assets/art/players/netherlands/v-van-dijk.png,PLAYER PHOTO (bench),Netherlands
+nation,NETHERLANDS,S. DE VRIJ,assets/art/players/netherlands/s-de-vrij.png,PLAYER PHOTO (bench),Netherlands
+nation,NETHERLANDS,N. DE JONG,assets/art/players/netherlands/n-de-jong.png,PLAYER PHOTO (bench),Netherlands
+nation,NETHERLANDS,M. VAN BOMMEL,assets/art/players/netherlands/m-van-bommel.png,PLAYER PHOTO (bench),Netherlands
+nation,NETHERLANDS,G. WIJNALDUM,assets/art/players/netherlands/g-wijnaldum.png,PLAYER PHOTO (bench),Netherlands
+nation,NETHERLANDS,D. KUYT,assets/art/players/netherlands/d-kuyt.png,PLAYER PHOTO (bench),Netherlands
+nation,NETHERLANDS,K. HUNTELAAR,assets/art/players/netherlands/k-huntelaar.png,PLAYER PHOTO (bench),Netherlands
+nation,BELGIUM,,assets/art/ui/flags/flag-belgium.png,BADGE/FLAG,
+nation,BELGIUM,T. COURTOIS,assets/art/players/belgium/t-courtois.png,PLAYER PHOTO (starting 6),Belgium
+nation,BELGIUM,V. KOMPANY,assets/art/players/belgium/v-kompany.png,PLAYER PHOTO (starting 6),Belgium
+nation,BELGIUM,J. VERTONGHEN,assets/art/players/belgium/j-vertonghen.png,PLAYER PHOTO (starting 6),Belgium
+nation,BELGIUM,K. DE BRUYNE,assets/art/players/belgium/k-de-bruyne.png,PLAYER PHOTO (starting 6),Belgium
+nation,BELGIUM,E. HAZARD,assets/art/players/belgium/e-hazard.png,PLAYER PHOTO (starting 6),Belgium
+nation,BELGIUM,R. LUKAKU,assets/art/players/belgium/r-lukaku.png,PLAYER PHOTO (starting 6),Belgium
+nation,BELGIUM,T. ALDERWEIRELD,assets/art/players/belgium/t-alderweireld.png,PLAYER PHOTO (bench),Belgium
+nation,BELGIUM,T. MEUNIER,assets/art/players/belgium/t-meunier.png,PLAYER PHOTO (bench),Belgium
+nation,BELGIUM,A. WITSEL,assets/art/players/belgium/a-witsel.png,PLAYER PHOTO (bench),Belgium
+nation,BELGIUM,M. FELLAINI,assets/art/players/belgium/m-fellaini.png,PLAYER PHOTO (bench),Belgium
+nation,BELGIUM,D. MERTENS,assets/art/players/belgium/d-mertens.png,PLAYER PHOTO (bench),Belgium
+nation,BELGIUM,Y. CARRASCO,assets/art/players/belgium/y-carrasco.png,PLAYER PHOTO (bench),Belgium
+nation,BELGIUM,M. DEMBELE,assets/art/players/belgium/m-dembele.png,PLAYER PHOTO (bench),Belgium
+nation,CROATIA,,assets/art/ui/flags/flag-croatia.png,BADGE/FLAG,
+nation,CROATIA,D. SUBASIC,assets/art/players/croatia/d-subasic.png,PLAYER PHOTO (starting 6),Croatia
+nation,CROATIA,D. LOVREN,assets/art/players/croatia/d-lovren.png,PLAYER PHOTO (starting 6),Croatia
+nation,CROATIA,S. VRSALJKO,assets/art/players/croatia/s-vrsaljko.png,PLAYER PHOTO (starting 6),Croatia
+nation,CROATIA,L. MODRIC,assets/art/players/croatia/l-modric.png,PLAYER PHOTO (starting 6),Croatia
+nation,CROATIA,I. PERISIC,assets/art/players/croatia/i-perisic.png,PLAYER PHOTO (starting 6),Croatia
+nation,CROATIA,M. MANDZUKIC,assets/art/players/croatia/m-mandzukic.png,PLAYER PHOTO (starting 6),Croatia
+nation,CROATIA,D. VIDA,assets/art/players/croatia/d-vida.png,PLAYER PHOTO (bench),Croatia
+nation,CROATIA,I. RAKITIC,assets/art/players/croatia/i-rakitic.png,PLAYER PHOTO (bench),Croatia
+nation,CROATIA,M. BROZOVIC,assets/art/players/croatia/m-brozovic.png,PLAYER PHOTO (bench),Croatia
+nation,CROATIA,M. KOVACIC,assets/art/players/croatia/m-kovacic.png,PLAYER PHOTO (bench),Croatia
+nation,CROATIA,A. REBIC,assets/art/players/croatia/a-rebic.png,PLAYER PHOTO (bench),Croatia

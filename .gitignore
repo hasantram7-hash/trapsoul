@@ -1,0 +1,10 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+# .kiro/ must NOT be ignored — required for Kiroween 2026 Hackathon judging
+!.kiro/

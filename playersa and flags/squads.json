@@ -1,0 +1,1036 @@
+[
+ {
+  "country": "REAL MADRID",
+  "players": [
+   {
+    "name": "I. CASILLAS",
+    "skin": 0,
+    "role": 0,
+    "speed": 76,
+    "power": 100
+   },
+   {
+    "name": "S. RAMOS",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 172
+   },
+   {
+    "name": "MARCELO",
+    "skin": 1,
+    "role": 1,
+    "speed": 74,
+    "power": 175
+   },
+   {
+    "name": "L. MODRIC",
+    "skin": 0,
+    "role": 2,
+    "speed": 79,
+    "power": 179
+   },
+   {
+    "name": "K. BENZEMA",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 184
+   },
+   {
+    "name": "C. RONALDO",
+    "skin": 0,
+    "role": 3,
+    "speed": 85,
+    "power": 188
+   }
+  ]
+ },
+ {
+  "country": "BARCELONA",
+  "players": [
+   {
+    "name": "V. VALDES",
+    "skin": 0,
+    "role": 0,
+    "speed": 78,
+    "power": 100
+   },
+   {
+    "name": "G. PIQUE",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 169
+   },
+   {
+    "name": "DANI ALVES",
+    "skin": 1,
+    "role": 1,
+    "speed": 75,
+    "power": 176
+   },
+   {
+    "name": "XAVI",
+    "skin": 0,
+    "role": 2,
+    "speed": 80,
+    "power": 174
+   },
+   {
+    "name": "L. MESSI",
+    "skin": 0,
+    "role": 3,
+    "speed": 84,
+    "power": 188
+   },
+   {
+    "name": "L. SUAREZ",
+    "skin": 1,
+    "role": 3,
+    "speed": 83,
+    "power": 184
+   }
+  ]
+ },
+ {
+  "country": "ATLETICO MADRID",
+  "players": [
+   {
+    "name": "J. OBLAK",
+    "skin": 0,
+    "role": 0,
+    "speed": 79,
+    "power": 100
+   },
+   {
+    "name": "D. GODIN",
+    "skin": 1,
+    "role": 1,
+    "speed": 76,
+    "power": 170
+   },
+   {
+    "name": "FILIPE LUIS",
+    "skin": 1,
+    "role": 1,
+    "speed": 77,
+    "power": 176
+   },
+   {
+    "name": "KOKE",
+    "skin": 0,
+    "role": 2,
+    "speed": 76,
+    "power": 175
+   },
+   {
+    "name": "A. GRIEZMANN",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 182
+   },
+   {
+    "name": "DIEGO COSTA",
+    "skin": 0,
+    "role": 3,
+    "speed": 79,
+    "power": 178
+   }
+  ]
+ },
+ {
+  "country": "BAYERN MUNICH",
+  "players": [
+   {
+    "name": "M. NEUER",
+    "skin": 0,
+    "role": 0,
+    "speed": 78,
+    "power": 100
+   },
+   {
+    "name": "P. LAHM",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 176
+   },
+   {
+    "name": "J. BOATENG",
+    "skin": 2,
+    "role": 1,
+    "speed": 77,
+    "power": 173
+   },
+   {
+    "name": "B. SCHWEINSTEIGER",
+    "skin": 0,
+    "role": 2,
+    "speed": 79,
+    "power": 175
+   },
+   {
+    "name": "A. ROBBEN",
+    "skin": 0,
+    "role": 3,
+    "speed": 84,
+    "power": 182
+   },
+   {
+    "name": "R. LEWANDOWSKI",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 185
+   }
+  ]
+ },
+ {
+  "country": "JUVENTUS",
+  "players": [
+   {
+    "name": "G. BUFFON",
+    "skin": 0,
+    "role": 0,
+    "speed": 78,
+    "power": 100
+   },
+   {
+    "name": "G. CHIELLINI",
+    "skin": 0,
+    "role": 1,
+    "speed": 74,
+    "power": 172
+   },
+   {
+    "name": "L. BONUCCI",
+    "skin": 0,
+    "role": 1,
+    "speed": 74,
+    "power": 175
+   },
+   {
+    "name": "P. POGBA",
+    "skin": 2,
+    "role": 2,
+    "speed": 78,
+    "power": 177
+   },
+   {
+    "name": "P. DYBALA",
+    "skin": 1,
+    "role": 3,
+    "speed": 79,
+    "power": 180
+   },
+   {
+    "name": "G. HIGUAIN",
+    "skin": 0,
+    "role": 3,
+    "speed": 79,
+    "power": 186
+   }
+  ]
+ },
+ {
+  "country": "DORTMUND",
+  "players": [
+   {
+    "name": "R. WEIDENFELLER",
+    "skin": 0,
+    "role": 0,
+    "speed": 79,
+    "power": 100
+   },
+   {
+    "name": "M. HUMMELS",
+    "skin": 0,
+    "role": 1,
+    "speed": 74,
+    "power": 175
+   },
+   {
+    "name": "L. PISZCZEK",
+    "skin": 0,
+    "role": 1,
+    "speed": 75,
+    "power": 175
+   },
+   {
+    "name": "M. GOTZE",
+    "skin": 0,
+    "role": 2,
+    "speed": 80,
+    "power": 179
+   },
+   {
+    "name": "M. REUS",
+    "skin": 0,
+    "role": 3,
+    "speed": 82,
+    "power": 185
+   },
+   {
+    "name": "P. AUBAMEYANG",
+    "skin": 2,
+    "role": 3,
+    "speed": 81,
+    "power": 181
+   }
+  ]
+ },
+ {
+  "country": "PSG",
+  "players": [
+   {
+    "name": "S. SIRIGU",
+    "skin": 0,
+    "role": 0,
+    "speed": 79,
+    "power": 100
+   },
+   {
+    "name": "THIAGO SILVA",
+    "skin": 1,
+    "role": 1,
+    "speed": 76,
+    "power": 170
+   },
+   {
+    "name": "MARQUINHOS",
+    "skin": 1,
+    "role": 1,
+    "speed": 75,
+    "power": 172
+   },
+   {
+    "name": "M. VERRATTI",
+    "skin": 0,
+    "role": 2,
+    "speed": 76,
+    "power": 172
+   },
+   {
+    "name": "E. CAVANI",
+    "skin": 1,
+    "role": 3,
+    "speed": 81,
+    "power": 180
+   },
+   {
+    "name": "Z. IBRAHIMOVIC",
+    "skin": 0,
+    "role": 3,
+    "speed": 76,
+    "power": 186
+   }
+  ]
+ },
+ {
+  "country": "MANCHESTER UNITED",
+  "players": [
+   {
+    "name": "E. VAN DER SAR",
+    "skin": 0,
+    "role": 0,
+    "speed": 78,
+    "power": 100
+   },
+   {
+    "name": "R. FERDINAND",
+    "skin": 0,
+    "role": 1,
+    "speed": 75,
+    "power": 170
+   },
+   {
+    "name": "N. VIDIC",
+    "skin": 0,
+    "role": 1,
+    "speed": 74,
+    "power": 174
+   },
+   {
+    "name": "M. CARRICK",
+    "skin": 0,
+    "role": 2,
+    "speed": 80,
+    "power": 175
+   },
+   {
+    "name": "W. ROONEY",
+    "skin": 0,
+    "role": 3,
+    "speed": 81,
+    "power": 185
+   },
+   {
+    "name": "R. VAN PERSIE",
+    "skin": 0,
+    "role": 3,
+    "speed": 82,
+    "power": 185
+   }
+  ]
+ },
+ {
+  "country": "MANCHESTER CITY",
+  "players": [
+   {
+    "name": "J. HART",
+    "skin": 0,
+    "role": 0,
+    "speed": 79,
+    "power": 100
+   },
+   {
+    "name": "V. KOMPANY",
+    "skin": 0,
+    "role": 1,
+    "speed": 77,
+    "power": 172
+   },
+   {
+    "name": "P. ZABALETA",
+    "skin": 0,
+    "role": 1,
+    "speed": 77,
+    "power": 168
+   },
+   {
+    "name": "D. SILVA",
+    "skin": 0,
+    "role": 2,
+    "speed": 79,
+    "power": 180
+   },
+   {
+    "name": "S. AGUERO",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 184
+   },
+   {
+    "name": "E. DZEKO",
+    "skin": 0,
+    "role": 3,
+    "speed": 79,
+    "power": 183
+   }
+  ]
+ },
+ {
+  "country": "CHELSEA",
+  "players": [
+   {
+    "name": "P. CECH",
+    "skin": 0,
+    "role": 0,
+    "speed": 79,
+    "power": 100
+   },
+   {
+    "name": "J. TERRY",
+    "skin": 0,
+    "role": 1,
+    "speed": 75,
+    "power": 172
+   },
+   {
+    "name": "B. IVANOVIC",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 173
+   },
+   {
+    "name": "F. LAMPARD",
+    "skin": 0,
+    "role": 2,
+    "speed": 76,
+    "power": 173
+   },
+   {
+    "name": "E. HAZARD",
+    "skin": 0,
+    "role": 3,
+    "speed": 82,
+    "power": 179
+   },
+   {
+    "name": "D. DROGBA",
+    "skin": 2,
+    "role": 3,
+    "speed": 83,
+    "power": 185
+   }
+  ]
+ },
+ {
+  "country": "INTER MILAN",
+  "players": [
+   {
+    "name": "J. CESAR",
+    "skin": 1,
+    "role": 0,
+    "speed": 78,
+    "power": 100
+   },
+   {
+    "name": "LUCIO",
+    "skin": 1,
+    "role": 1,
+    "speed": 78,
+    "power": 176
+   },
+   {
+    "name": "J. ZANETTI",
+    "skin": 0,
+    "role": 1,
+    "speed": 78,
+    "power": 168
+   },
+   {
+    "name": "W. SNEIJDER",
+    "skin": 0,
+    "role": 2,
+    "speed": 78,
+    "power": 172
+   },
+   {
+    "name": "D. MILITO",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 183
+   },
+   {
+    "name": "S. ETOO",
+    "skin": 2,
+    "role": 3,
+    "speed": 79,
+    "power": 186
+   }
+  ]
+ },
+ {
+  "country": "PORTUGAL",
+  "players": [
+   {
+    "name": "RUI PATRICIO",
+    "skin": 0,
+    "role": 0,
+    "speed": 75,
+    "power": 100
+   },
+   {
+    "name": "PEPE",
+    "skin": 0,
+    "role": 1,
+    "speed": 78,
+    "power": 173
+   },
+   {
+    "name": "R. CARVALHO",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 172
+   },
+   {
+    "name": "J. MOUTINHO",
+    "skin": 0,
+    "role": 2,
+    "speed": 79,
+    "power": 180
+   },
+   {
+    "name": "NANI",
+    "skin": 0,
+    "role": 3,
+    "speed": 83,
+    "power": 186
+   },
+   {
+    "name": "C. RONALDO",
+    "skin": 0,
+    "role": 3,
+    "speed": 85,
+    "power": 188
+   }
+  ]
+ },
+ {
+  "country": "BRAZIL",
+  "players": [
+   {
+    "name": "ALISSON",
+    "skin": 1,
+    "role": 0,
+    "speed": 76,
+    "power": 100
+   },
+   {
+    "name": "T. SILVA",
+    "skin": 1,
+    "role": 1,
+    "speed": 76,
+    "power": 168
+   },
+   {
+    "name": "MARCELO",
+    "skin": 1,
+    "role": 1,
+    "speed": 74,
+    "power": 175
+   },
+   {
+    "name": "P. COUTINHO",
+    "skin": 1,
+    "role": 2,
+    "speed": 76,
+    "power": 172
+   },
+   {
+    "name": "NEYMAR",
+    "skin": 1,
+    "role": 3,
+    "speed": 83,
+    "power": 187
+   },
+   {
+    "name": "GABRIEL JESUS",
+    "skin": 1,
+    "role": 3,
+    "speed": 82,
+    "power": 186
+   }
+  ]
+ },
+ {
+  "country": "ARGENTINA",
+  "players": [
+   {
+    "name": "S. ROMERO",
+    "skin": 0,
+    "role": 0,
+    "speed": 75,
+    "power": 100
+   },
+   {
+    "name": "J. MASCHERANO",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 174
+   },
+   {
+    "name": "N. OTAMENDI",
+    "skin": 0,
+    "role": 1,
+    "speed": 77,
+    "power": 174
+   },
+   {
+    "name": "A. DI MARIA",
+    "skin": 0,
+    "role": 2,
+    "speed": 80,
+    "power": 179
+   },
+   {
+    "name": "L. MESSI",
+    "skin": 0,
+    "role": 3,
+    "speed": 84,
+    "power": 188
+   },
+   {
+    "name": "S. AGUERO",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 184
+   }
+  ]
+ },
+ {
+  "country": "FRANCE",
+  "players": [
+   {
+    "name": "H. LLORIS",
+    "skin": 0,
+    "role": 0,
+    "speed": 79,
+    "power": 100
+   },
+   {
+    "name": "R. VARANE",
+    "skin": 2,
+    "role": 1,
+    "speed": 76,
+    "power": 172
+   },
+   {
+    "name": "S. UMTITI",
+    "skin": 2,
+    "role": 1,
+    "speed": 75,
+    "power": 169
+   },
+   {
+    "name": "P. POGBA",
+    "skin": 2,
+    "role": 2,
+    "speed": 78,
+    "power": 177
+   },
+   {
+    "name": "A. GRIEZMANN",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 182
+   },
+   {
+    "name": "K. MBAPPE",
+    "skin": 2,
+    "role": 3,
+    "speed": 86,
+    "power": 185
+   }
+  ]
+ },
+ {
+  "country": "SPAIN",
+  "players": [
+   {
+    "name": "I. CASILLAS",
+    "skin": 0,
+    "role": 0,
+    "speed": 76,
+    "power": 100
+   },
+   {
+    "name": "S. RAMOS",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 172
+   },
+   {
+    "name": "G. PIQUE",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 169
+   },
+   {
+    "name": "A. INIESTA",
+    "skin": 0,
+    "role": 2,
+    "speed": 76,
+    "power": 174
+   },
+   {
+    "name": "D. VILLA",
+    "skin": 0,
+    "role": 3,
+    "speed": 82,
+    "power": 178
+   },
+   {
+    "name": "F. TORRES",
+    "skin": 0,
+    "role": 3,
+    "speed": 79,
+    "power": 183
+   }
+  ]
+ },
+ {
+  "country": "GERMANY",
+  "players": [
+   {
+    "name": "M. NEUER",
+    "skin": 0,
+    "role": 0,
+    "speed": 78,
+    "power": 100
+   },
+   {
+    "name": "P. LAHM",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 176
+   },
+   {
+    "name": "J. BOATENG",
+    "skin": 2,
+    "role": 1,
+    "speed": 77,
+    "power": 173
+   },
+   {
+    "name": "T. KROOS",
+    "skin": 0,
+    "role": 2,
+    "speed": 76,
+    "power": 175
+   },
+   {
+    "name": "T. MULLER",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 185
+   },
+   {
+    "name": "M. KLOSE",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 183
+   }
+  ]
+ },
+ {
+  "country": "ITALY",
+  "players": [
+   {
+    "name": "G. BUFFON",
+    "skin": 0,
+    "role": 0,
+    "speed": 78,
+    "power": 100
+   },
+   {
+    "name": "G. CHIELLINI",
+    "skin": 0,
+    "role": 1,
+    "speed": 74,
+    "power": 172
+   },
+   {
+    "name": "L. BONUCCI",
+    "skin": 0,
+    "role": 1,
+    "speed": 74,
+    "power": 175
+   },
+   {
+    "name": "A. PIRLO",
+    "skin": 0,
+    "role": 2,
+    "speed": 80,
+    "power": 175
+   },
+   {
+    "name": "M. BALOTELLI",
+    "skin": 2,
+    "role": 3,
+    "speed": 79,
+    "power": 181
+   },
+   {
+    "name": "C. IMMOBILE",
+    "skin": 0,
+    "role": 3,
+    "speed": 79,
+    "power": 183
+   }
+  ]
+ },
+ {
+  "country": "ENGLAND",
+  "players": [
+   {
+    "name": "J. HART",
+    "skin": 0,
+    "role": 0,
+    "speed": 79,
+    "power": 100
+   },
+   {
+    "name": "J. TERRY",
+    "skin": 0,
+    "role": 1,
+    "speed": 75,
+    "power": 172
+   },
+   {
+    "name": "R. FERDINAND",
+    "skin": 0,
+    "role": 1,
+    "speed": 75,
+    "power": 170
+   },
+   {
+    "name": "S. GERRARD",
+    "skin": 0,
+    "role": 2,
+    "speed": 79,
+    "power": 175
+   },
+   {
+    "name": "W. ROONEY",
+    "skin": 0,
+    "role": 3,
+    "speed": 81,
+    "power": 185
+   },
+   {
+    "name": "H. KANE",
+    "skin": 0,
+    "role": 3,
+    "speed": 83,
+    "power": 178
+   }
+  ]
+ },
+ {
+  "country": "NETHERLANDS",
+  "players": [
+   {
+    "name": "M. STEKELENBURG",
+    "skin": 0,
+    "role": 0,
+    "speed": 75,
+    "power": 100
+   },
+   {
+    "name": "J. HEITINGA",
+    "skin": 0,
+    "role": 1,
+    "speed": 78,
+    "power": 174
+   },
+   {
+    "name": "G. VAN BRONCKHORST",
+    "skin": 0,
+    "role": 1,
+    "speed": 76,
+    "power": 173
+   },
+   {
+    "name": "W. SNEIJDER",
+    "skin": 0,
+    "role": 2,
+    "speed": 78,
+    "power": 172
+   },
+   {
+    "name": "A. ROBBEN",
+    "skin": 0,
+    "role": 3,
+    "speed": 84,
+    "power": 182
+   },
+   {
+    "name": "R. VAN PERSIE",
+    "skin": 0,
+    "role": 3,
+    "speed": 82,
+    "power": 185
+   }
+  ]
+ },
+ {
+  "country": "BELGIUM",
+  "players": [
+   {
+    "name": "T. COURTOIS",
+    "skin": 0,
+    "role": 0,
+    "speed": 79,
+    "power": 100
+   },
+   {
+    "name": "V. KOMPANY",
+    "skin": 0,
+    "role": 1,
+    "speed": 77,
+    "power": 172
+   },
+   {
+    "name": "J. VERTONGHEN",
+    "skin": 0,
+    "role": 1,
+    "speed": 75,
+    "power": 176
+   },
+   {
+    "name": "K. DE BRUYNE",
+    "skin": 0,
+    "role": 2,
+    "speed": 79,
+    "power": 174
+   },
+   {
+    "name": "E. HAZARD",
+    "skin": 0,
+    "role": 3,
+    "speed": 82,
+    "power": 179
+   },
+   {
+    "name": "R. LUKAKU",
+    "skin": 2,
+    "role": 3,
+    "speed": 80,
+    "power": 184
+   }
+  ]
+ },
+ {
+  "country": "CROATIA",
+  "players": [
+   {
+    "name": "D. SUBASIC",
+    "skin": 0,
+    "role": 0,
+    "speed": 77,
+    "power": 100
+   },
+   {
+    "name": "D. LOVREN",
+    "skin": 0,
+    "role": 1,
+    "speed": 78,
+    "power": 169
+   },
+   {
+    "name": "S. VRSALJKO",
+    "skin": 0,
+    "role": 1,
+    "speed": 78,
+    "power": 173
+   },
+   {
+    "name": "L. MODRIC",
+    "skin": 0,
+    "role": 2,
+    "speed": 79,
+    "power": 179
+   },
+   {
+    "name": "I. PERISIC",
+    "skin": 0,
+    "role": 3,
+    "speed": 81,
+    "power": 179
+   },
+   {
+    "name": "M. MANDZUKIC",
+    "skin": 0,
+    "role": 3,
+    "speed": 80,
+    "power": 179
+   }
+  ]
+ }
+]
