@@ -833,7 +833,6 @@ const toggleFullscreen = () => {
 
   return (
     <div
-      onPointerDown={handleUserGesture}
       className="relative h-dvh w-screen overflow-hidden flex flex-col bg-[#050812] select-none font-['Silkscreen']"
     >
       {/* Rotate Your Device Overlay for Portrait mode */}

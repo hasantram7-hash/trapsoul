@@ -24,7 +24,7 @@ interface Props {
   onClose: () => void;
 }
 
-const TABS: WardrobeTab[] = ['Body', 'Hair', 'Face', 'Outfit', 'Hats', 'Shoes', 'Accessories', 'Aura'];
+const TABS: WardrobeTab[] = ['Skins', 'Skin Tone', 'Hair', 'Face', 'Outfit', 'Hats', 'Shoes', 'Accessories', 'Aura'];
 
 export const Wardrobe: React.FC<Props> = ({
   config,
@@ -35,7 +35,7 @@ export const Wardrobe: React.FC<Props> = ({
   onUnlockAd,
   onClose,
 }) => {
-  const [activeTab, setActiveTab] = useState<WardrobeTab>('Body');
+  const [activeTab, setActiveTab] = useState<WardrobeTab>('Skins');
   const [watchingItem, setWatchingItem] = useState<string | null>(null);
   const previewRef = useRef<HTMLCanvasElement | null>(null);
   const adTimerRef = useRef<number | null>(null);

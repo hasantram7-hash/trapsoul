@@ -219,10 +219,10 @@ export class GameRenderer {
     ctx.save();
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
-    ctx.imageSmoothingEnabled = true;
-    ctx.translate(ctx.canvas.width / 2, ctx.canvas.height / 2 + 34);
-    ctx.scale(3.2, 3.2);
-    ctx.drawImage(sprite, -24, -64, 48, 64);
+    ctx.imageSmoothingEnabled = false;
+    ctx.translate(ctx.canvas.width / 2, ctx.canvas.height / 2);
+    ctx.scale(2.5, 2.5);
+    ctx.drawImage(sprite, -24, -32, 48, 64);
     ctx.restore();
   }
 

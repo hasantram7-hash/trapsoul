@@ -2,7 +2,8 @@ import { DEFAULT_CHARACTER_CONFIG, type CharacterConfig } from './characterConfi
 import type { SavedGameData } from './types/game';
 
 export type WardrobeTab =
-  | 'Body'
+  | 'Skins'
+  | 'Skin Tone'
   | 'Hair'
   | 'Face'
   | 'Outfit'
@@ -53,7 +54,7 @@ function makeItems(
   }));
 }
 
-export const SKINS = makeItems('skin', 'Body', [
+export const SKINS = makeItems('skin', 'Skins', [
   ['cursed_wraith', 'Cursed Wraith', free, '#4C1D95', '#A855F7'],
   ['silhouette_default', 'Soul Knight', free, '#F7FAFF', '#00E5FF'],
   ['pumpkin_soul', 'Pumpkin Troll', deaths(20), '#8A3B16', '#F97316'],
@@ -62,7 +63,7 @@ export const SKINS = makeItems('skin', 'Body', [
   ['crimson_spectre', 'Crimson Spectre', deaths(100), '#70232B', '#EF4444'],
 ]);
 
-export const SKIN_TONES = makeItems('skinTone', 'Body', [
+export const SKIN_TONES = makeItems('skinTone', 'Skin Tone', [
   ['tone_light', 'Porcelain', free, '#F7D9C6'],
   ['tone_fair', 'Fair', free, '#F0BE9D'],
   ['tone_warm', 'Warm Sand', deaths(5), '#DDA27D'],
