@@ -357,9 +357,12 @@ export class GameRenderer {
     ctx.clearRect(0, 0, 48, 64);
 
     const outfit = ITEMS_BY_ID.get(config.outfit);
-    const skinTone = ITEMS_BY_ID.get(config.skinTone)?.color ?? '#F0BE9D';
-    const skin = ITEMS_BY_ID.get(config.skin);
-    const accent = outfit?.accent ?? skin?.accent ?? '#00E5FF';
+    const skinToneItem = ITEMS_BY_ID.get(config.skinTone);
+    const skinTone = skinToneItem?.color ?? '#F0BE9D';
+    const skinItem = ITEMS_BY_ID.get(config.skin);
+    const isHumanSkin = config.skin === 'silhouette_default';
+    const bodyColor = isHumanSkin ? skinTone : (skinItem?.color ?? '#F0BE9D');
+    const accent = outfit?.accent ?? skinItem?.accent ?? '#00E5FF';
     const outfitColor = outfit?.color ?? '#E8F0EF';
     const hairItem = ITEMS_BY_ID.get(config.hairColor);
     const auraItem = ITEMS_BY_ID.get(config.aura);
@@ -431,7 +434,7 @@ export class GameRenderer {
       ctx.lineWidth = 1;
       ctx.fillRect(-3, 0, 6, 8);
       ctx.strokeRect(-3, 0, 6, 8);
-      ctx.fillStyle = skinTone;
+      ctx.fillStyle = bodyColor;
       ctx.fillRect(-2, 7, 4, 8);
       ctx.strokeRect(-2, 7, 4, 8);
       ctx.fillRect(-3, 14, 6, 5);
@@ -466,13 +469,13 @@ export class GameRenderer {
     drawArm(7, 25 - breathing, rightArmAngle);
 
     // Neck and face.
-    ctx.fillStyle = skinTone;
+    ctx.fillStyle = bodyColor;
     ctx.fillRect(-4, 18 - breathing, 8, 7);
     ctx.save();
     ctx.translate(0, 14 - breathing);
     ctx.rotate(headTilt);
     ctx.translate(0, -(14 - breathing));
-    ctx.fillStyle = '#FFF1DC';
+    ctx.fillStyle = bodyColor;
     ctx.fillRect(-8, 7 - breathing, 16, 14);
     ctx.strokeStyle = '#171820';
     ctx.strokeRect(-8, 7 - breathing, 16, 14);
