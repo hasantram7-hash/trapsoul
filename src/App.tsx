@@ -277,15 +277,75 @@ export default function App() {
   };
 
   // Fullscreen and Orientation Lock on first tap
-  const handleUserGesture = () => {
+  const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
+
+const handleUserGesture = () => {
     retroAudio.playClick();
     try {
-      if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+      if (!isFullscreen) {
         document.documentElement.requestFullscreen().catch(() => {});
+      } else {
+        document.exitFullscreen().catch(() => {});
       }
-      if (screen.orientation && (screen.orientation as any).lock) {
-        (screen.orientation as any).lock('landscape').catch(() => {});
+      setIsFullscreen(prev => !prev);
+    } catch {}
+  };
+
+useEffect(() => {
+    const ro = new ResizeObserver(fit);
+    ro.observe(canvasWrapRef.current!);
+    const handleFullscreenChange = () => {
+      setIsFullscreen(!!document.fullscreenElement);
+      fit();
+    };
+    document.addEventListener('fullscreenchange', handleFullscreenChange);
+    document.addEventListener('webkitfullscreenchange', handleFullscreenChange);
+    document.addEventListener('mozfullscreenchange', handleFullscreenChange);
+    document.addEventListener('msfullscreenchange', handleFullscreenChange);
+    return () => {
+      ro.disconnect();
+      document.removeEventListener('fullscreenchange', handleFullscreenChange);
+      document.removeEventListener('webkitfullscreenchange', handleFullscreenChange);
+      document.removeEventListener('mozfullscreenchange', handleFullscreenChange);
+      document.removeEventListener('msfullscreenchange', handleFullscreenChange);
+    };
+  }, [isFullscreen]);
+
+const fit = (): void => {
+    const wrap = canvasWrapRef.current;
+    const canvas = canvasRef.current;
+    if (!wrap || !canvas) return;
+
+    const availableWidth = isFullscreen ? window.innerWidth : wrap.getBoundingClientRect().width;
+    const availableHeight = isFullscreen ? window.innerHeight : wrap.getBoundingClientRect().height;
+
+    if (availableWidth === 0 || availableHeight === 0) return;
+    const scaleX = availableWidth / GAME_WIDTH;
+    const scaleY = availableHeight / GAME_HEIGHT;
+    const scale = Math.min(scaleX, scaleY);
+    const cssWidth = GAME_WIDTH * scale;
+    const cssHeight = GAME_HEIGHT * scale;
+    const dpr = window.devicePixelRatio || 1;
+    const pixelWidth = Math.max(1, Math.round(cssWidth * dpr));
+    const pixelHeight = Math.max(1, Math.round(cssHeight * dpr));
+
+    canvas.style.width = `${cssWidth}px`;
+    canvas.style.height = `${cssHeight}px`;
+    if (canvas.width !== pixelWidth || canvas.height !== pixelHeight) {
+      canvas.width = pixelWidth;
+      canvas.height = pixelHeight;
+    }
+  };
+
+const toggleFullscreen = () => {
+    retroAudio.playClick();
+    try {
+      if (!isFullscreen) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else {
+        document.exitFullscreen().catch(() => {});
       }
+      setIsFullscreen(prev => !prev);
     } catch {}
   };
 
