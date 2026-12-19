@@ -1,4 +1,4 @@
-package com.trapsoul.game;
+package com.ramhem.trapsoul;
 
 import android.os.Bundle;
 import android.util.Log;

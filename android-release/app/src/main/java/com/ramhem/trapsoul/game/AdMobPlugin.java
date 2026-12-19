@@ -1,4 +1,4 @@
-package com.trapsoul.game;
+package com.ramhem.trapsoul;
 
 import android.util.Log;
 import android.webkit.JavascriptInterface;

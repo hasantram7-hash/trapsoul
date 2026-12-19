@@ -13,7 +13,7 @@ android {
     compileSdkVersion 34
 
     defaultConfig {
-        applicationId "com.trapsoul.game"
+        applicationId "com.ramhem.trapsoul"
         minSdkVersion 21
         targetSdkVersion 34
         versionCode 1

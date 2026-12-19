@@ -15,7 +15,7 @@ public_apk_path = os.path.join(public_dir, 'TRAPSOUL-v1.0.0-release.apk')
 # Create AndroidManifest.xml
 manifest_content = """<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.trapsoul.game"
+    package="com.ramhem.trapsoul"
     android:versionCode="1"
     android:versionName="1.0.0">
 
@@ -32,7 +32,7 @@ manifest_content = """<?xml version="1.0" encoding="utf-8"?>
         android:supportsRtl="true"
         android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
         <activity
-            android:name="com.trapsoul.game.MainActivity"
+            android:name="com.ramhem.trapsoul.MainActivity"
             android:exported="true"
             android:screenOrientation="landscape"
             android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode">
@@ -50,7 +50,7 @@ with open(os.path.join(release_dir, 'AndroidManifest.xml'), 'w') as f:
 
 # Capacitor config
 cap_config = """{
-  "appId": "com.trapsoul.game",
+  "appId": "com.ramhem.trapsoul",
   "appName": "TRAPSOUL",
   "webDir": "dist",
   "bundledWebRuntime": false,
