@@ -3,6 +3,7 @@ import { SavedGameData } from '../types/game';
 import { retroAudio } from '../audio/retroAudio';
 import { SpookyTooltip } from './SpookyTooltip';
 import { DevDock } from './DevDock';
+import { Shield, FileText } from 'lucide-react';
 
 // ── Rounded-line SVG icons (1.75 px stroke, no fill) ─────────────────────────
 
@@ -383,6 +384,15 @@ export const MainMenu: React.FC<Props> = ({
               tooltip: 'View movement, jump, and quick-restart keybinds',
               icon: <IconHelpCircle />,
               action: () => setShowControls(true),
+            },
+            {
+              label: lang === 'hi' ? 'गोपनीयता' : 'Privacy',
+              tooltip: 'View our Privacy Policy and data practices',
+              icon: <FileText />,
+              action: () => {
+                retroAudio.playClick();
+                window.open('https://policies.google.com/privacy', '_blank', 'noopener,noreferrer');
+              },
             },
           ].map(({ label, tooltip, icon, action }) => (
             <SpookyTooltip key={label} label={tooltip} placement="top">

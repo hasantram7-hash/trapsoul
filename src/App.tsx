@@ -25,6 +25,7 @@ import type { CharacterConfig } from './characterConfig';
 import { retroAudio } from './audio/retroAudio';
 import { gameStorage } from './storage/gameStorage';
 import { getTrollComment } from './narrator/trollNarrator';
+import { admob } from './services/admob';
 
 // UI Components
 import { MainMenu } from './ui/MainMenu';
@@ -113,6 +114,20 @@ export default function App() {
   );
   const [adUnlockedItems, setAdUnlockedItems] = useState<string[]>(loadAdUnlockedItems);
   const [gameMode, setGameMode] = useState<GameMode>('menu');
+
+  // AdMob Integration
+  useEffect(() => {
+    if (admob.isAvailable()) {
+      // Show banner on menu, level select, shop, settings, etc.
+      const showBannerModes: GameMode[] = ['menu', 'level_select', 'shop', 'settings', 'achievements', 'daily', 'paused', 'level_cleared', 'speedrun'];
+      const shouldShowBanner = showBannerModes.includes(gameMode);
+      if (shouldShowBanner) {
+        admob.showBanner();
+      } else {
+        admob.hideBanner();
+      }
+    }
+  }, [gameMode]);
 
   // Portrait Mode Detection
   const [isPortrait, setIsPortrait] = useState<boolean>(false);
@@ -338,7 +353,7 @@ export default function App() {
   }, []);
 
   // Instant Respawn (<0.25s)
-  const triggerDeath = useCallback((isPlayer2: boolean = false) => {
+  const triggerDeath = useCallback((isPlayer2: boolean = false, offerRevive: boolean = false) => {
     if (isRespawningRef.current && !isPlayer2) return;
     const targetPlayer = isPlayer2 ? player2Ref.current : playerRef.current;
     if (!targetPlayer.alive) return;
@@ -370,34 +385,16 @@ export default function App() {
       if (trollMessageTimerRef.current) clearTimeout(trollMessageTimerRef.current);
       trollMessageTimerRef.current = setTimeout(() => setTrollMessage(null), 3000);
 
-      // Instant respawn in under 0.25s
-      setTimeout(() => {
-        resetTraps(currentLevelRef.current.traps, currentLevelRef.current.blocks);
-        const checkpointTrap = currentLevelRef.current.traps.find((trap) =>
-          trap.type === 'checkpoint' &&
-          Math.abs(Number(trap.customData?.spawnX ?? trap.x) - checkpointSpawnRef.current.x) < 1 &&
-          Math.abs(Number(trap.customData?.spawnY ?? trap.y) - checkpointSpawnRef.current.y) < 1
-        );
-        if (checkpointTrap) checkpointTrap.triggered = true;
-        const checkpoint2Trap = currentLevelRef.current.traps.find((trap) =>
-          trap.type === 'checkpoint' &&
-          Math.abs(Number(trap.customData?.spawnX ?? trap.x) - checkpointSpawn2Ref.current.x) < 1 &&
-          Math.abs(Number(trap.customData?.spawnY ?? trap.y) - checkpointSpawn2Ref.current.y) < 1
-        );
-        if (checkpoint2Trap) checkpoint2Trap.triggered = true;
-        targetPlayer.x = checkpointSpawnRef.current.x;
-        targetPlayer.y = checkpointSpawnRef.current.y;
-        targetPlayer.vx = 0;
-        targetPlayer.vy = 0;
-        cameraRef.current = { x: 0, y: 0 };
-        targetPlayer.alive = true;
-        targetPlayer.grounded = false;
-        targetPlayer.gravityFlipped = false;
-        targetPlayer.reversedControls = false;
-        targetPlayer.squashStretch = { sx: 1, sy: 1 };
-        spawnAgeRef.current = 0;
-        isRespawningRef.current = false;
-      }, 230);
+      // Offer revive via rewarded interstitial ad (only if not in endless mode and not too many deaths)
+      if (offerRevive && gameMode === 'playing' && levelDeathsRef.current <= 3) {
+        // Show revive prompt modal - handled by HUD
+        // The actual ad trigger will be called from the HUD component
+        // For now, just do instant respawn
+        performRespawn(targetPlayer);
+      } else {
+        // Instant respawn in under 0.25s
+        setTimeout(() => performRespawn(targetPlayer), 230);
+      }
     } else {
       setTimeout(() => {
         targetPlayer.x = checkpointSpawn2Ref.current.x;
@@ -410,7 +407,45 @@ export default function App() {
         targetPlayer.reversedControls = false;
       }, 230);
     }
-  }, [saveData.settings.language]);
+  }, [saveData.settings.language, gameMode]);
+
+  const performRespawn = (targetPlayer: PlayerState) => {
+    resetTraps(currentLevelRef.current.traps, currentLevelRef.current.blocks);
+    const checkpointTrap = currentLevelRef.current.traps.find((trap) =>
+      trap.type === 'checkpoint' &&
+      Math.abs(Number(trap.customData?.spawnX ?? trap.x) - checkpointSpawnRef.current.x) < 1 &&
+      Math.abs(Number(trap.customData?.spawnY ?? trap.y) - checkpointSpawnRef.current.y) < 1
+    );
+    if (checkpointTrap) checkpointTrap.triggered = true;
+    const checkpoint2Trap = currentLevelRef.current.traps.find((trap) =>
+      trap.type === 'checkpoint' &&
+      Math.abs(Number(trap.customData?.spawnX ?? trap.x) - checkpointSpawn2Ref.current.x) < 1 &&
+      Math.abs(Number(trap.customData?.spawnY ?? trap.y) - checkpointSpawn2Ref.current.y) < 1
+    );
+    if (checkpoint2Trap) checkpoint2Trap.triggered = true;
+    targetPlayer.x = checkpointSpawnRef.current.x;
+    targetPlayer.y = checkpointSpawnRef.current.y;
+    targetPlayer.vx = 0;
+    targetPlayer.vy = 0;
+    cameraRef.current = { x: 0, y: 0 };
+    targetPlayer.alive = true;
+    targetPlayer.grounded = false;
+    targetPlayer.gravityFlipped = false;
+    targetPlayer.reversedControls = false;
+    targetPlayer.squashStretch = { sx: 1, sy: 1 };
+    spawnAgeRef.current = 0;
+    isRespawningRef.current = false;
+  };
+
+  // Handle rewarded ad revive callback
+  const handleRewardedRevive = useCallback(async () => {
+    const rewarded = await admob.showRewardedInterstitial();
+    if (rewarded) {
+      // Revive at checkpoint without counting as death
+      performRespawn(playerRef.current);
+      retroAudio.playDoorEnter();
+    }
+  }, []);
 
   // Hint button: 3-second trap glow
   const handleTriggerHint = () => {
@@ -827,6 +862,7 @@ export default function App() {
             onTriggerHint={handleTriggerHint}
             onPause={() => setGameMode('paused')}
             onRestart={() => triggerDeath(false)}
+            onRevive={handleRewardedRevive}
             isCoop={isCoopRef.current}
           />
         )}

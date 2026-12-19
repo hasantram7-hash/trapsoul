@@ -2,7 +2,7 @@ import React from 'react';
 import { GameSettings, ColorBlindMode } from '../types/game';
 import { retroAudio } from '../audio/retroAudio';
 import { gameStorage } from '../storage/gameStorage';
-import { X, Volume2, VolumeX, Music, Monitor, Eye, Sliders, ShieldCheck } from 'lucide-react';
+import { X, Volume2, VolumeX, Music, Monitor, Eye, Sliders, ShieldCheck, FileText, Shield } from 'lucide-react';
 
 interface Props {
   settings: GameSettings;
@@ -13,6 +13,7 @@ interface Props {
 
 export const SettingsModal: React.FC<Props> = ({ settings, adsRemoved, onUpdate, onClose }) => {
   const lang = settings.language;
+  const [showPrivacyPolicy, setShowPrivacyPolicy] = React.useState(false);
 
   const handleToggleSound = () => {
     const next = !settings.soundEnabled;
@@ -313,8 +314,146 @@ export const SettingsModal: React.FC<Props> = ({ settings, adsRemoved, onUpdate,
               </button>
             )}
           </div>
+
+          {/* Privacy Policy */}
+          <div className="pt-3 border-t border-amber-950 flex items-center justify-between">
+            <div className="text-xs font-['Silkscreen'] text-amber-300/80">
+              <div className="flex items-center gap-2">
+                <FileText size={14} className="text-amber-400" />
+                <span>{lang === 'hi' ? 'गोपनीयता नीति' : 'Privacy Policy'}</span>
+              </div>
+              <div className="text-[10px] text-amber-400/50 mt-0.5">
+                {lang === 'hi'
+                  ? 'हम आपके डेटा को कैसे एकत्रित और उपयोग करते हैं'
+                  : 'How we collect and use your data'}
+              </div>
+            </div>
+            <button
+              onClick={() => {
+                retroAudio.playClick();
+                setShowPrivacyPolicy(true);
+              }}
+              className="px-3 py-1.5 rounded bg-stone-800 hover:bg-stone-700 text-amber-200 border border-stone-700 text-xs font-['Silkscreen'] cursor-pointer flex items-center gap-1.5"
+            >
+              <Shield size={14} />
+              <span>{lang === 'hi' ? 'देखें' : 'VIEW'}</span>
+            </button>
+          </div>
         </div>
       </div>
+
+      {/* Privacy Policy Modal */}
+      {showPrivacyPolicy && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/90 backdrop-blur-sm p-4 select-none" onClick={() => setShowPrivacyPolicy(false)}>
+          <div className="relative w-full max-w-3xl bg-[#1a0c07] border-2 border-amber-600 rounded-2xl shadow-[0_0_40px_rgba(245,158,11,0.4)] overflow-hidden flex flex-col max-h-[90vh]" onClick={(e) => e.stopPropagation()}>
+            <div className="flex items-center justify-between px-6 py-4 border-b border-amber-900 bg-[#261008]">
+              <h2 className="text-base sm:text-lg font-bold font-['Press_Start_2P'] text-amber-400">
+                {lang === 'hi' ? 'गोपनीयता नीति' : 'PRIVACY POLICY'}
+              </h2>
+              <button
+                onClick={() => {
+                  retroAudio.playClick();
+                  setShowPrivacyPolicy(false);
+                }}
+                className="p-1.5 rounded-lg bg-red-950 hover:bg-red-800 text-amber-200 border border-red-700 cursor-pointer"
+              >
+                <X size={18} />
+              </button>
+            </div>
+            <div className="p-6 overflow-y-auto space-y-4 text-amber-200 font-['Silkscreen'] text-xs leading-relaxed">
+              <p className="text-amber-400 font-bold">
+                {lang === 'hi' ? 'TRAPSOUL: कर्सड एडिशन - गोपनीयता नीति' : 'TRAPSOUL: Cursed Edition - Privacy Policy'}
+              </p>
+              <p className="text-amber-200/70">
+                {lang === 'hi'
+                  ? 'अंतिम अद्यतन: 19 दिसंबर, 2026'
+                  : 'Last Updated: December 19, 2026'}
+              </p>
+
+              <div className="border-t border-amber-950 pt-4 space-y-3">
+                <h3 className="text-amber-500 font-['Press_Start_2P'] text-xs">
+                  {lang === 'hi' ? '1. हम कौन सा डेटा एकत्रित करते हैं' : '1. Information We Collect'}
+                </h3>
+                <p>
+                  {lang === 'hi'
+                    ? 'TRAPSOUL एक स्थानीय-प्रथम गेम है। हम कोई व्यक्तिगत पहचान योग्य जानकारी (PII) एकत्रित नहीं करते। गेम स्थानीय रूप से संग्रहीत करता है:'
+                    : 'TRAPSOUL is a local-first game. We do not collect personally identifiable information (PII). The game stores locally:'}
+                </p>
+                <ul className="list-disc list-inside space-y-1 text-amber-200/70 ml-4">
+                  <li>{lang === 'hi' ? 'खेल प्रगति (स्तर पूर्ण, मृत्यु, आत्माएं, सितारे)' : 'Game progress (levels cleared, deaths, souls, stars)'}</li>
+                  <li>{lang === 'hi' ? 'कस्टमाइज़ेशन प्राथमिकताएं (स्किन, हैट, सेटिंग्स)' : 'Customization preferences (skins, hats, settings)'}</li>
+                  <li>{lang === 'hi' ? 'विज्ञापन प्राथमिकताएं और सहमति स्थिति' : 'Ad preferences and consent state'}</li>
+                </ul>
+              </div>
+
+              <div className="border-t border-amber-950 pt-4 space-y-3">
+                <h3 className="text-amber-500 font-['Press_Start_2P'] text-xs">
+                  {lang === 'hi' ? '2. तृतीय-पक्ष सेवाएं' : '2. Third-Party Services'}
+                </h3>
+                <p>
+                  {lang === 'hi'
+                    ? 'TRAPSOUL विज्ञापन और विश्लेषण के लिए Google AdSense / AdMob का उपयोग करता है। ये सेवाएं संसाधित कर सकती हैं:'
+                    : 'TRAPSOUL uses Google AdSense / AdMob for advertising and analytics. These services may process:'}
+                </p>
+                <ul className="list-disc list-inside space-y-1 text-amber-200/70 ml-4">
+                  <li>{lang === 'hi' ? 'गुमनाम डिवाइस पहचानकर्ता (विज्ञापन आईडी)' : 'Anonymous device identifiers (Ad ID)'}</li>
+                  <li>{lang === 'hi' ? 'IP पता (भौगोलिक लक्ष्यीकरण के लिए)' : 'IP address (for geo-targeting)'}</li>
+                  <li>{lang === 'hi' ? 'विज्ञापन इंटरैक्शन डेटा (इंप्रेशन, क्लिक)' : 'Ad interaction data (impressions, clicks)'}</li>
+                </ul>
+                <p className="text-amber-200/70">
+                  {lang === 'hi'
+                    ? 'Google की गोपनीयता नीति: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="underline text-amber-400 hover:text-amber-300">policies.google.com/privacy</a>'
+                    : "Google's Privacy Policy: <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\" className=\"underline text-amber-400 hover:text-amber-300\">policies.google.com/privacy</a>"}
+                </p>
+              </div>
+
+              <div className="border-t border-amber-950 pt-4 space-y-3">
+                <h3 className="text-amber-500 font-['Press_Start_2P'] text-xs">
+                  {lang === 'hi' ? '3. विज्ञापन वैयक्तिकरण और सहमति' : '3. Ad Personalization & Consent'}
+                </h3>
+                <p className="text-amber-200/70">
+                  {lang === 'hi'
+                    ? 'डिफ़ॉल्ट रूप से, गैर-वैयक्तिकृत विज्ञापन दिखाए जाते हैं। यदि आप क्षेत्रीय नियमों (जैसे GDPR, CCPA) के अधीन हैं, तो Google सहमति प्रबंधन प्लेटफ़ॉर्म (CMP) के माध्यम से वैयक्तिकृत विज्ञापनों के लिए सहमति का अनुरोध करेगा। आप किसी भी समय सेटिंग्स में विज्ञापन वैयक्तिकरण ऑप्ट-आउट प्रबंधित कर सकते हैं।'
+                    : 'By default, non-personalized ads are shown. If you are subject to regional regulations (e.g., GDPR, CCPA), Google will request consent for personalized ads via the Consent Management Platform (CMP). You can manage ad personalization opt-outs in Settings at any time.'}
+                </p>
+              </div>
+
+              <div className="border-t border-amber-950 pt-4 space-y-3">
+                <h3 className="text-amber-500 font-['Press_Start_2P'] text-xs">
+                  {lang === 'hi' ? '4. डेटा प्रतिधारण और हटाना' : '4. Data Retention & Deletion'}
+                </h3>
+                <p className="text-amber-200/70">
+                  {lang === 'hi'
+                    ? 'सभी गेम डेटा आपके डिवाइस पर स्थानीय रूप से संग्रहीत होता है। गेम को अनइंस्टॉल करने या ब्राउज़र डेटा साफ़ करने से सभी प्रगति मिट जाती है। हम कोई सर्वर-साइड डेटा संग्रहीत नहीं करते।'
+                    : 'All game data is stored locally on your device. Uninstalling the game or clearing browser data erases all progress. We store no server-side data.'}
+                </p>
+              </div>
+
+              <div className="border-t border-amber-950 pt-4 space-y-3">
+                <h3 className="text-amber-500 font-['Press_Start_2P'] text-xs">
+                  {lang === 'hi' ? '5. संपर्क' : '5. Contact'}
+                </h3>
+                <p className="text-amber-200/70">
+                  {lang === 'hi'
+                    ? 'गोपनीयता संबंधी प्रश्नों के लिए: <a href="mailto:privacy@trapsoul.game" className="underline text-amber-400 hover:text-amber-300">privacy@trapsoul.game</a>'
+                    : 'For privacy inquiries: <a href="mailto:privacy@trapsoul.game" className="underline text-amber-400 hover:text-amber-300">privacy@trapsoul.game</a>'}
+                </p>
+              </div>
+
+              <div className="border-t border-amber-950 pt-4 space-y-3">
+                <h3 className="text-amber-500 font-['Press_Start_2P'] text-xs">
+                  {lang === 'hi' ? '6. AdSense / AdMob प्रकाशक जानकारी' : '6. AdSense / AdMob Publisher Info'}
+                </h3>
+                <p className="text-amber-200/70 text-[10px]">
+                  {lang === 'hi'
+                    ? 'वेब AdSense: pub-4647159990347590 | Android AdMob: pub-1352153538954102'
+                    : 'Web AdSense: pub-4647159990347590 | Android AdMob: pub-1352153538954102'}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

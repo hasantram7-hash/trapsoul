@@ -5,5 +5,11 @@
   "bundledWebRuntime": false,
   "server": {
     "androidScheme": "https"
+  },
+  "plugins": {
+    "AdMob": {
+      "bannerAdUnitId": "ca-app-pub-1352153538954102/3653885417",
+      "rewardedInterstitialAdUnitId": "ca-app-pub-1352153538954102/7491545306"
+    }
   }
 }

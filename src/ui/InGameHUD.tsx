@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { LevelData, GameSettings } from '../types/game';
 import { retroAudio } from '../audio/retroAudio';
 import { SpookyTooltip } from './SpookyTooltip';
+import { HeartPulse, Zap } from 'lucide-react';
 
 // ── Rounded-line SVG icons (1.75 px stroke) ───────────────────────────────────
 
@@ -88,6 +89,7 @@ interface Props {
   onTriggerHint: () => void;
   onPause: () => void;
   onRestart: () => void;
+  onRevive?: () => void;
   isCoop?: boolean;
 }
 
@@ -105,10 +107,12 @@ export const InGameHUD: React.FC<Props> = ({
   onTriggerHint,
   onPause,
   onRestart,
+  onRevive,
   isCoop,
 }) => {
   const lang = settings.language;
   const [muted, setMuted] = useState<boolean>(!settings.musicEnabled);
+  const [showRevive, setShowRevive] = useState<boolean>(false);
 
   const formatTime = (sec: number): string => {
     const mins = Math.floor(sec / 60);
@@ -286,6 +290,22 @@ export const InGameHUD: React.FC<Props> = ({
               <IconPause />
             </button>
           </SpookyTooltip>
+
+          {/* Revive via Ad */}
+          {onRevive && deathCount > 0 && deathCount <= 3 && (
+            <SpookyTooltip label="Watch an ad to revive at checkpoint" placement="bottom">
+              <button
+                type="button"
+                onClick={(e) => { e.stopPropagation(); retroAudio.playClick(); onRevive(); }}
+                style={{ ...hudBtnStyle, touchAction: 'manipulation', width: 40, height: 40, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', color: '#F59E0B', borderColor: 'rgba(245,158,11,0.5)' }}
+                aria-label="Revive via rewarded ad"
+                onMouseEnter={(e) => applyHover(e.currentTarget as HTMLButtonElement, true, '245,158,11')}
+                onMouseLeave={(e) => applyHover(e.currentTarget as HTMLButtonElement, false, '245,158,11')}
+              >
+                <HeartPulse size={16} />
+              </button>
+            </SpookyTooltip>
+          )}
         </div>
       </div>
 
